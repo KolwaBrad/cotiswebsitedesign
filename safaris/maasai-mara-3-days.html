@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maasai Mara 3 Days 2 Nights Safari | Kenya Wildlife Adventure | Cotis Safaris</title>
+    <meta name="description" content="Experience the world-famous Maasai Mara National Reserve on this 3-day safari. Witness the Great Migration, Big Five wildlife, and Maasai culture.">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Maasai Mara 3 Days Safari | Cotis Safaris">
+    <meta property="og:description" content="3-day safari adventure in Kenya's iconic Maasai Mara National Reserve. Wildlife viewing, cultural experiences, and luxury accommodation.">
+    <meta property="og:image" content="https://source.unsplash.com/1200x630/?maasai-mara,lion,safari">
+    <meta property="og:url" content="https://cotissafaris.com/safaris/maasai-mara-3-days.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://cotissafaris.com/wp-content/uploads/2023/09/favicon-192x192-1.png">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    
+    <!-- Additional styles for safari detail page -->
+    <style>
+        .safari-hero {
+            height: 70vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://cotissafaris.com/wp-content/uploads/2024/08/Wildlife-Safari-Credit-Elewana-Tortilis-Camp-scaled.jpeg') center/cover;
+            display: flex;
+            align-items: center;
+            color: var(--pure-white);
+            position: relative;
+        }
+        
+        .safari-badges {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        
+        .safari-badge {
+            background: rgba(212, 160, 23, 0.9);
+            color: var(--pure-white);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        
+        .safari-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+        
+        .safari-main {
+            background: var(--pure-white);
+        }
+        
+        .safari-sidebar {
+            background: var(--sandy-beige);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            height: fit-content;
+            position: sticky;
+            top: 100px;
+        }
+        
+        .tab-container {
+            margin-top: 30px;
+        }
+        
+        .tab-buttons {
+            display: flex;
+            border-bottom: 2px solid #eee;
+            margin-bottom: 30px;
+        }
+        
+        .tab-button {
+            background: none;
+            border: none;
+            padding: 15px 25px;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--volcanic-rock);
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+            transition: var(--transition-smooth);
+        }
+        
+        .tab-button.active {
+            color: var(--earthy-brown);
+            border-bottom-color: var(--savannah-gold);
+        }
+        
+        .tab-content {
+            display: none;
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
+        .itinerary-day {
+            background: var(--sandy-beige);
+            padding: 25px;
+            border-radius: var(--border-radius);
+            margin-bottom: 20px;
+        }
+        
+        .itinerary-day h4 {
+            color: var(--earthy-brown);
+            margin-bottom: 15px;
+            font-size: 1.25rem;
+        }
+        
+        .safari-map {
+            height: 400px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+        }
+        
+        .inclusions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 20px;
+        }
+        
+        .inclusions-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .inclusions-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding-left: 25px;
+        }
+        
+        .inclusions-list li:before {
+            content: "✓";
+            color: var(--acacia-green);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        .exclusions-list li:before {
+            content: "✗";
+            color: #e74c3c;
+        }
+        
+        .highlight-box {
+            background: var(--savannah-gold);
+            color: var(--pure-white);
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin-bottom: 20px;
+        }
+        
+        .highlight-box h3 {
+            color: var(--pure-white);
+            margin-bottom: 10px;
+        }
+        
+        @media (max-width: 768px) {
+            .safari-content {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .safari-sidebar {
+                position: static;
+                order: -1;
+            }
+            
+            .safari-badges {
+                position: static;
+                margin-top: 20px;
+                justify-content: center;
+            }
+            
+            .tab-buttons {
+                flex-wrap: wrap;
+            }
+            
+            .tab-button {
+                flex: 1;
+                min-width: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="../index.html" class="logo-link">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2023/09/Logo-1-Transparent.png" alt="Cotis Safaris Logo" class="logo">
+                </a>
+                
+                <nav class="nav">
+                    <a href="../index.html" class="nav-link">Home</a>
+                    <div class="dropdown">
+                        <a href="#" class="nav-link">Destinations</a>
+                        <div class="dropdown-menu">
+                            <a href="../destinations/kenya.html" class="dropdown-item">Kenya</a>
+                            <a href="../destinations/tanzania.html" class="dropdown-item">Tanzania</a>
+                            <a href="../destinations/uganda.html" class="dropdown-item">Uganda</a>
+                            <a href="../destinations/zanzibar.html" class="dropdown-item">Zanzibar</a>
+                        </div>
+                    </div>
+                    <a href="../safari-packages.html" class="nav-link">Safari Packages</a>
+                    <a href="../our-experiences.html" class="nav-link">Our Experiences</a>
+                    <a href="../about-us.html" class="nav-link">About Us</a>
+                    <a href="../safari-stories.html" class="nav-link">Safari Stories</a>
+                    <a href="../contact.html" class="nav-link">Contact</a>
+                    <button class="btn btn-primary" data-modal="quote">Request Quote</button>
+                </nav>
+                
+                <button class="mobile-menu-toggle">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Safari Hero Section -->
+    <section class="safari-hero">
+        <div class="safari-badges">
+            <span class="safari-badge">3 Days</span>
+            <span class="safari-badge">Kenya</span>
+            <span class="safari-badge">Wildlife</span>
+            <span class="safari-badge">Big Five</span>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="fade-in">Maasai Mara 3 Days 2 Nights Safari</h1>
+                <p class="fade-in">Experience the world-famous Maasai Mara National Reserve, home to the Great Migration and the Big Five</p>
+                <div class="fade-in" style="margin-top: 20px;">
+                    <button class="btn btn-primary" data-modal="quote" style="margin-right: 15px;">Request Quote</button>
+                    <a href="../safari-packages.html" class="btn btn-secondary">Back to All Safaris</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safari Content -->
+    <section class="section">
+        <div class="container">
+            <div class="safari-content">
+                <!-- Main Content -->
+                <div class="safari-main">
+                    <!-- Overview -->
+                    <div class="fade-in">
+                        <h2>Safari Overview</h2>
+                        <p>Embark on an unforgettable 3-day safari adventure in Kenya's most famous national reserve. The Maasai Mara is renowned for its exceptional population of lions, leopards, cheetahs, and the annual migration of zebra, Thomson's gazelle, and wildebeest from the Serengeti every year from July to October.</p>
+                        
+                        <p>This safari offers you the perfect opportunity to witness the Big Five in their natural habitat while experiencing the rich culture of the Maasai people. Our expert guides will ensure you have the best wildlife viewing experiences while learning about conservation efforts and the delicate ecosystem of the Mara.</p>
+                    </div>
+
+                    <!-- Tabbed Content -->
+                    <div class="tab-container fade-in">
+                        <div class="tab-buttons">
+                            <button class="tab-button active" onclick="showTab('itinerary')">Detailed Itinerary</button>
+                            <button class="tab-button" onclick="showTab('map')">Route Map</button>
+                            <button class="tab-button" onclick="showTab('inclusions')">Inclusions & Exclusions</button>
+                        </div>
+
+                        <!-- Itinerary Tab -->
+                        <div id="itinerary" class="tab-content active">
+                            <div class="itinerary-day">
+                                <h4>Day 1: Nairobi to Maasai Mara</h4>
+                                <p><strong>Morning:</strong> Pick up from your hotel in Nairobi at 7:00 AM. Drive through the Great Rift Valley with a brief stop at the viewpoint to admire the breathtaking scenery and take photos.</p>
+                                
+                                <p><strong>Afternoon:</strong> Arrive at Maasai Mara National Reserve around 12:00 PM. Check in at your accommodation and enjoy lunch. At 3:30 PM, embark on your first game drive in the reserve.</p>
+                                
+                                <p><strong>Evening:</strong> Return to your lodge/camp for dinner and overnight stay. Optional: Enjoy traditional Maasai entertainment around the campfire.</p>
+                                
+                                <p><strong>Accommodation:</strong> Mara Serena Safari Lodge or similar</p>
+                                <p><strong>Meals:</strong> Lunch and Dinner</p>
+                            </div>
+
+                            <div class="itinerary-day">
+                                <h4>Day 2: Full Day Maasai Mara Game Drive</h4>
+                                <p><strong>Early Morning:</strong> Optional hot air balloon safari at 6:00 AM (additional cost) followed by champagne breakfast in the bush.</p>
+                                
+                                <p><strong>Morning:</strong> After breakfast, embark on a full day game drive with packed lunch. Explore different areas of the reserve in search of the Big Five and other wildlife.</p>
+                                
+                                <p><strong>Afternoon:</strong> Continue game viewing and visit the Mara River (seasonal) to witness the dramatic river crossings during the Great Migration (July-October).</p>
+                                
+                                <p><strong>Evening:</strong> Optional visit to a traditional Maasai village to learn about their culture and way of life (additional cost). Return to lodge for dinner.</p>
+                                
+                                <p><strong>Accommodation:</strong> Mara Serena Safari Lodge or similar</p>
+                                <p><strong>Meals:</strong> Breakfast, Lunch, and Dinner</p>
+                            </div>
+
+                            <div class="itinerary-day">
+                                <h4>Day 3: Maasai Mara to Nairobi</h4>
+                                <p><strong>Morning:</strong> Early morning game drive at 6:30 AM to catch the wildlife at their most active. Return to lodge for breakfast and check out.</p>
+                                
+                                <p><strong>Late Morning:</strong> Depart Maasai Mara at 10:00 AM and drive back to Nairobi with game viewing en route as you exit the park.</p>
+                                
+                                <p><strong>Afternoon:</strong> Arrive in Nairobi around 3:00 PM. Drop off at your hotel or Jomo Kenyatta International Airport for your onward journey.</p>
+                                
+                                <p><strong>Meals:</strong> Breakfast and Lunch</p>
+                            </div>
+                        </div>
+
+                        <!-- Map Tab -->
+                        <div id="map" class="tab-content">
+                            <h3>Safari Route Map</h3>
+                            <p>Follow the route from Nairobi through the Great Rift Valley to the world-famous Maasai Mara National Reserve.</p>
+                            <div id="safari-map" class="safari-map"></div>
+                            <div style="margin-top: 20px;">
+                                <h4>Key Locations:</h4>
+                                <ul>
+                                    <li><strong>Nairobi:</strong> Starting and ending point</li>
+                                    <li><strong>Great Rift Valley Viewpoint:</strong> Scenic stop with panoramic views</li>
+                                    <li><strong>Maasai Mara National Reserve:</strong> Main safari destination</li>
+                                    <li><strong>Mara River:</strong> Famous for wildebeest crossings</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Inclusions Tab -->
+                        <div id="inclusions" class="tab-content">
+                            <div class="inclusions-grid">
+                                <div>
+                                    <h3 style="color: var(--acacia-green);">What's Included</h3>
+                                    <ul class="inclusions-list">
+                                        <li>Transport in a 4WD safari vehicle with pop-up roof</li>
+                                        <li>Professional English-speaking driver/guide</li>
+                                        <li>Accommodation for 2 nights (full board)</li>
+                                        <li>All meals as specified in the itinerary</li>
+                                        <li>All park entrance fees</li>
+                                        <li>Game drives as specified</li>
+                                        <li>Bottled water during game drives</li>
+                                        <li>Pick up and drop off in Nairobi</li>
+                                        <li>All government taxes and service charges</li>
+                                    </ul>
+                                </div>
+                                
+                                <div>
+                                    <h3 style="color: #e74c3c;">What's Not Included</h3>
+                                    <ul class="inclusions-list exclusions-list">
+                                        <li>International flights</li>
+                                        <li>Visa fees</li>
+                                        <li>Travel insurance</li>
+                                        <li>Personal expenses and tips</li>
+                                        <li>Alcoholic beverages</li>
+                                        <li>Hot air balloon safari ($450 per person)</li>
+                                        <li>Maasai village visit ($20 per person)</li>
+                                        <li>Optional activities not mentioned</li>
+                                        <li>Items of personal nature</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="safari-sidebar fade-in">
+                    <div class="highlight-box">
+                        <h3>Quick Safari Facts</h3>
+                        <p><strong>Duration:</strong> 3 Days / 2 Nights</p>
+                        <p><strong>Destination:</strong> Maasai Mara, Kenya</p>
+                        <p><strong>Best Time:</strong> Year-round, July-October for migration</p>
+                        <p><strong>Group Size:</strong> 2-6 people per vehicle</p>
+                    </div>
+
+                    <div style="margin-bottom: 25px;">
+                        <h3>Safari Highlights</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.2);">Big Five wildlife viewing</li>
+                            <li style="padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.2);">Great Migration (seasonal)</li>
+                            <li style="padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.2);">Great Rift Valley views</li>
+                            <li style="padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.2);">Maasai cultural experience</li>
+                            <li style="padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.2);">Sunrise/sunset game drives</li>
+                            <li style="padding: 8px 0;">Optional hot air balloon safari</li>
+                        </ul>
+                    </div>
+
+                    <div style="margin-bottom: 25px;">
+                        <h3>Accommodation</h3>
+                        <p><strong>Mara Serena Safari Lodge</strong></p>
+                        <p>Luxury lodge overlooking the Mara plains with excellent wildlife viewing opportunities right from your room.</p>
+                    </div>
+
+                    <div style="text-align: center;">
+                        <button class="btn btn-primary" data-modal="quote" style="width: 100%; margin-bottom: 15px;">Request Quote</button>
+                        <a href="../contact.html" class="btn btn-secondary" style="width: 100%;">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Request Modal -->
+    <div id="quote-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2>Request Quote: Maasai Mara 3 Days Safari</h2>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 33.33%;"></div>
+            </div>
+            
+            <form id="quote-form">
+                <!-- Step 1: Trip Details -->
+                <div class="modal-step">
+                    <h3>Step 1: Trip Details</h3>
+                    <div class="form-group">
+                        <label class="form-label">Preferred Start Date</label>
+                        <input type="date" name="start_date" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Number of Adults</label>
+                        <input type="number" name="adults" class="form-input" min="1" max="6" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Number of Children</label>
+                        <input type="number" name="children" class="form-input" min="0" max="4">
+                    </div>
+                    <input type="hidden" name="safari_package" value="Maasai Mara 3 Days 2 Nights">
+                    <button type="button" class="btn btn-primary btn-next">Next Step</button>
+                </div>
+                
+                <!-- Step 2: Personal Details -->
+                <div class="modal-step" style="display: none;">
+                    <h3>Step 2: Personal Details</h3>
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" name="name" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" name="email" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" name="phone" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Country</label>
+                        <input type="text" name="country" class="form-input" required>
+                    </div>
+                    <button type="button" class="btn btn-secondary btn-prev">Previous</button>
+                    <button type="button" class="btn btn-primary btn-next">Next Step</button>
+                </div>
+                
+                <!-- Step 3: Preferences -->
+                <div class="modal-step" style="display: none;">
+                    <h3>Step 3: Preferences & Add-ons</h3>
+                    <div class="form-group">
+                        <label class="form-label">Budget Range (USD)</label>
+                        <select name="budget" class="form-input">
+                            <option value="">Select Budget Range</option>
+                            <option value="1000-1500">$1,000 - $1,500</option>
+                            <option value="1500-2500">$1,500 - $2,500</option>
+                            <option value="2500-4000">$2,500 - $4,000</option>
+                            <option value="4000+">$4,000+</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Add-ons (Optional)</label>
+                        <div style="margin-top: 10px;">
+                            <label style="display: block; margin-bottom: 10px;">
+                                <input type="checkbox" name="addons[]" value="hot_air_balloon" style="margin-right: 8px;">
+                                Hot Air Balloon Safari (+$450 per person)
+                            </label>
+                            <label style="display: block; margin-bottom: 10px;">
+                                <input type="checkbox" name="addons[]" value="maasai_village" style="margin-right: 8px;">
+                                Maasai Village Visit (+$20 per person)
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Special Requests or Comments</label>
+                        <textarea name="comments" class="form-input form-textarea" placeholder="Dietary restrictions, special occasions, photography interests, etc."></textarea>
+                    </div>
+                    <button type="button" class="btn btn-secondary btn-prev">Previous</button>
+                    <button type="submit" class="btn btn-primary btn-submit">Submit Request</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="../about-us.html">About Us</a></li>
+                        <li><a href="../about-us.html#team">Meet the Team</a></li>
+                        <li><a href="../safari-stories.html">Safari Stories</a></li>
+                        <li><a href="../policies.html">Booking Policy</a></li>
+                        <li><a href="../policies.html#privacy">Privacy Policy</a></li>
+                        <li><a href="../policies.html#terms">Terms of Use</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Destinations</h3>
+                    <ul>
+                        <li><a href="../destinations/kenya.html">Kenya</a></li>
+                        <li><a href="../destinations/tanzania.html">Tanzania</a></li>
+                        <li><a href="../destinations/uganda.html">Uganda</a></li>
+                        <li><a href="../destinations/zanzibar.html">Zanzibar</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Safari Planning</h3>
+                    <ul>
+                        <li><a href="../safari-packages.html">All Safari Packages</a></li>
+                        <li><a href="../our-experiences.html">All Experiences</a></li>
+                        <li><a href="../safari-packages.html?experience=wildlife">Wildlife Safaris</a></li>
+                        <li><a href="../safari-packages.html?experience=gorilla">Gorilla Trekking</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact & Support</h3>
+                    <ul>
+                        <li><a href="../contact.html">Contact Us</a></li>
+                        <li><a href="mailto:info@cotissafaris.com">info@cotissafaris.com</a></li>
+                        <li><a href="tel:+254737459483">+254 737 459 483</a></li>
+                        <li><a href="tel:+254740033100">+254 740 033 100</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cotis Safaris Ltd. All rights reserved. | Built for authentic African safari experiences.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="btn btn-primary" style="position: fixed; bottom: 20px; right: 20px; display: none; z-index: 1000; border-radius: 50%; width: 50px; height: 50px;">↑</button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="../js/script.js"></script>
+    
+    <script>
+        // Tab functionality
+        function showTab(tabName) {
+            // Hide all tab contents
+            const tabContents = document.querySelectorAll('.tab-content');
+            tabContents.forEach(content => content.classList.remove('active'));
+            
+            // Remove active class from all buttons
+            const tabButtons = document.querySelectorAll('.tab-button');
+            tabButtons.forEach(button => button.classList.remove('active'));
+            
+            // Show selected tab and activate button
+            document.getElementById(tabName).classList.add('active');
+            event.target.classList.add('active');
+            
+            // Initialize map when map tab is shown
+            if (tabName === 'map') {
+                setTimeout(initializeSafariMap, 100);
+            }
+        }
+        
+        // Initialize safari route map
+        function initializeSafariMap() {
+            const mapContainer = document.getElementById('safari-map');
+            if (!mapContainer || mapContainer.hasChildNodes()) return;
+            
+            // Safari route locations
+            const locations = [
+                {
+                    lat: -1.2921,
+                    lng: 36.8219,
+                    name: "Nairobi",
+                    description: "Starting point - Kenya's capital city"
+                },
+                {
+                    lat: -0.5143,
+                    lng: 36.0635,
+                    name: "Great Rift Valley Viewpoint",
+                    description: "Scenic stop with panoramic views"
+                },
+                {
+                    lat: -1.4061,
+                    lng: 35.0061,
+                    name: "Maasai Mara National Reserve",
+                    description: "Main safari destination"
+                },
+                {
+                    lat: -1.3833,
+                    lng: 35.0167,
+                    name: "Mara River",
+                    description: "Famous for wildebeest crossings"
+                }
+            ];
+            
+            // Initialize map using the global function
+            if (window.CotisSafaris && window.CotisSafaris.initSafariMap) {
+                window.CotisSafaris.initSafariMap(locations, 'safari-map');
+            }
+        }
+        
+        // Initialize map when page loads if map tab is active
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check if map tab is active on load
+            const mapTab = document.getElementById('map');
+            if (mapTab && mapTab.classList.contains('active')) {
+                setTimeout(initializeSafariMap, 500);
+            }
+        });
+    </script>
+</body>
+</html>

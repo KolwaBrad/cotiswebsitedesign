@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Plan Your Dream Safari | Cotis Safaris</title>
+    <meta name="description" content="Get in touch with Cotis Safaris. Contact our safari experts to plan your perfect African adventure. Email, phone, and office location in Nairobi, Kenya.">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Contact Us | Cotis Safaris">
+    <meta property="og:description" content="Contact our safari experts to plan your perfect African adventure. Based in Nairobi, Kenya.">
+    <meta property="og:image" content="https://cotissafaris.com/wp-content/uploads/2023/09/Logo-1-Transparent.png">
+    <meta property="og:url" content="https://cotissafaris.com/contact.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://cotissafaris.com/wp-content/uploads/2023/09/favicon-192x192-1.png">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Additional styles for contact page -->
+    <style>
+        .contact-info-card {
+            background: var(--pure-white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--card-shadow);
+            padding: 30px;
+            text-align: center;
+            transition: var(--transition-smooth);
+        }
+        
+        .contact-info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--card-shadow-hover);
+        }
+        
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--savannah-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 24px;
+            color: var(--pure-white);
+        }
+        
+        .contact-form {
+            background: var(--pure-white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--card-shadow);
+            padding: 40px;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+        
+        .business-hours {
+            background: var(--sandy-beige);
+            padding: 25px;
+            border-radius: var(--border-radius);
+            margin-top: 30px;
+        }
+        
+        .hours-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(128, 53, 6, 0.1);
+        }
+        
+        .hours-item:last-child {
+            border-bottom: none;
+        }
+        
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo-link">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2023/09/Logo-1-Transparent.png" alt="Cotis Safaris Logo" class="logo">
+                </a>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <div class="dropdown">
+                        <a href="#" class="nav-link">Destinations</a>
+                        <div class="dropdown-menu">
+                            <a href="destinations/kenya.html" class="dropdown-item">Kenya</a>
+                            <a href="destinations/tanzania.html" class="dropdown-item">Tanzania</a>
+                            <a href="destinations/uganda.html" class="dropdown-item">Uganda</a>
+                            <a href="destinations/zanzibar.html" class="dropdown-item">Zanzibar</a>
+                        </div>
+                    </div>
+                    <a href="safari-packages.html" class="nav-link">Safari Packages</a>
+                    <a href="our-experiences.html" class="nav-link">Our Experiences</a>
+                    <a href="about-us.html" class="nav-link">About Us</a>
+                    <a href="safari-stories.html" class="nav-link">Safari Stories</a>
+                    <a href="contact.html" class="nav-link active">Contact</a>
+                    <button class="btn btn-primary" data-modal="quote">Request Quote</button>
+                </nav>
+                
+                <button class="mobile-menu-toggle">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="height: 60vh; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://source.unsplash.com/1920x1080/?nairobi,kenya,city') center/cover;">
+        <div class="hero-content">
+            <h1 class="fade-in">Let's Plan Your Dream Safari</h1>
+            <p class="fade-in">Get in touch with our safari experts and start your African adventure</p>
+        </div>
+    </section>
+
+    <!-- Contact Information Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Get In Touch</h2>
+            <p class="section-subtitle fade-in">We're here to help you plan the perfect safari experience</p>
+            
+            <div class="grid grid-4">
+                <div class="contact-info-card fade-in">
+                    <div class="contact-icon">@</div>
+                    <h3>Email Us</h3>
+                    <p><a href="mailto:info@cotissafaris.com">info@cotissafaris.com</a></p>
+                    <p>We respond within 24 hours</p>
+                </div>
+                
+                <div class="contact-info-card fade-in">
+                    <div class="contact-icon">+</div>
+                    <h3>Call Us</h3>
+                    <p><a href="tel:+254737459483">+254 737 459 483</a></p>
+                    <p><a href="tel:+254740033100">+254 740 033 100</a></p>
+                    <p>Available 24/7</p>
+                </div>
+                
+                <div class="contact-info-card fade-in">
+                    <div class="contact-icon">•</div>
+                    <h3>Visit Us</h3>
+                    <p><strong>Cotis Safaris Ltd.</strong></p>
+                    <p>Nairobi, Kenya</p>
+                    <p>East Africa</p>
+                </div>
+                
+                <div class="contact-info-card fade-in">
+                    <div class="contact-icon">#</div>
+                    <h3>Follow Us</h3>
+                    <p>Stay connected for safari inspiration</p>
+                    <div style="margin-top: 15px;">
+                        <a href="#" style="margin-right: 10px; color: var(--earthy-brown);">Facebook</a>
+                        <a href="#" style="margin-right: 10px; color: var(--earthy-brown);">Instagram</a>
+                        <a href="#" style="color: var(--earthy-brown);">Twitter</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="section section-sandy">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form fade-in">
+                    <h2>Send Us a Message</h2>
+                    <p>Have a question about our safaris? Want to customize a package? We'd love to hear from you!</p>
+                    
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label class="form-label">Full Name *</label>
+                            <input type="text" name="name" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Email Address *</label>
+                            <input type="email" name="email" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" name="phone" class="form-input">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Subject *</label>
+                            <select name="subject" class="form-input" required>
+                                <option value="">Select a subject</option>
+                                <option value="safari-inquiry">Safari Inquiry</option>
+                                <option value="custom-package">Custom Package Request</option>
+                                <option value="group-booking">Group Booking</option>
+                                <option value="general-question">General Question</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Message *</label>
+                            <textarea name="message" class="form-input form-textarea" rows="6" placeholder="Tell us about your dream safari, preferred dates, group size, interests, or any questions you have..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+                
+                <!-- Additional Information -->
+                <div class="fade-in">
+                    <h2>Why Choose Cotis Safaris?</h2>
+                    <div class="card" style="margin-bottom: 30px;">
+                        <div class="card-content">
+                            <h3 class="card-title">Award-Winning Service</h3>
+                            <p class="card-text">Recognized for excellence in safari tourism with hundreds of satisfied customers from around the world.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card" style="margin-bottom: 30px;">
+                        <div class="card-content">
+                            <h3 class="card-title">Expert Local Guides</h3>
+                            <p class="card-text">Our experienced guides have intimate knowledge of East African wildlife and cultures.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card" style="margin-bottom: 30px;">
+                        <div class="card-content">
+                            <h3 class="card-title">Safety First</h3>
+                            <p class="card-text">Your safety is our priority. All our vehicles are well-maintained and our guides are trained in first aid.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-content">
+                            <h3 class="card-title">Sustainable Tourism</h3>
+                            <p class="card-text">We're committed to responsible tourism that benefits local communities and wildlife conservation.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Business Hours -->
+                    <div class="business-hours">
+                        <h3 style="color: var(--earthy-brown); margin-bottom: 20px;">Business Hours</h3>
+                        <div class="hours-item">
+                            <span><strong>Monday - Friday</strong></span>
+                            <span>9:00 AM - 6:00 PM</span>
+                        </div>
+                        <div class="hours-item">
+                            <span><strong>Saturday</strong></span>
+                            <span>9:00 AM - 4:00 PM</span>
+                        </div>
+                        <div class="hours-item">
+                            <span><strong>Sunday</strong></span>
+                            <span>10:00 AM - 2:00 PM</span>
+                        </div>
+                        <div class="hours-item">
+                            <span><strong>Emergency Contact</strong></span>
+                            <span>24/7 Available</span>
+                        </div>
+                        <p style="margin-top: 15px; font-size: 14px; color: var(--volcanic-rock);">
+                            <em>All times are East Africa Time (EAT). For urgent safari matters, our emergency line is available 24/7.</em>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Frequently Asked Questions</h2>
+            
+            <div class="grid grid-2">
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <h3 class="card-title">How far in advance should I book?</h3>
+                        <p class="card-text">We recommend booking at least 3-6 months in advance, especially for peak seasons (July-October and December-January). However, we can often accommodate last-minute bookings based on availability.</p>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <h3 class="card-title">What's included in safari packages?</h3>
+                        <p class="card-text">Our packages typically include accommodation, meals, park fees, professional guide, 4WD vehicle, and airport transfers. Specific inclusions vary by package - check individual safari details.</p>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <h3 class="card-title">Do you offer custom safari packages?</h3>
+                        <p class="card-text">Absolutely! We specialize in creating personalized safari experiences. Tell us your preferences, budget, and interests, and we'll design the perfect itinerary for you.</p>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <h3 class="card-title">What should I pack for a safari?</h3>
+                        <p class="card-text">Pack light, neutral-colored clothing, comfortable walking shoes, hat, sunscreen, binoculars, and camera. We'll provide a detailed packing list upon booking.</p>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <h3 class="card-title">Is travel insurance required?</h3>
+                        <p class="card-text">While not mandatory, we strongly recommend comprehensive travel insurance covering medical expenses, trip cancellation, and emergency evacuation.</p>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <h3 class="card-title">What's your cancellation policy?</h3>
+                        <p class="card-text">Cancellation terms vary by package and timing. Generally, cancellations 60+ days before departure incur minimal fees. See our full policy for details.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-3">
+                <p>Have more questions? <a href="#" onclick="document.getElementById('contact-form').scrollIntoView()" style="color: var(--earthy-brown); font-weight: 600;">Contact us directly</a> and we'll be happy to help!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Request Modal -->
+    <div id="quote-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2>Request Your Safari Quote</h2>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 33.33%;"></div>
+            </div>
+            
+            <form id="quote-form">
+                <!-- Step 1: Trip Details -->
+                <div class="modal-step">
+                    <h3>Step 1: Trip Details</h3>
+                    <div class="form-group">
+                        <label class="form-label">Preferred Start Date</label>
+                        <input type="date" name="start_date" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Duration (Days)</label>
+                        <select name="duration" class="form-input" required>
+                            <option value="">Select Duration</option>
+                            <option value="3">3 Days</option>
+                            <option value="5">5 Days</option>
+                            <option value="7">7 Days</option>
+                            <option value="10">10 Days</option>
+                            <option value="14">14 Days</option>
+                            <option value="custom">Custom</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Number of Adults</label>
+                        <input type="number" name="adults" class="form-input" min="1" max="20" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Number of Children</label>
+                        <input type="number" name="children" class="form-input" min="0" max="10">
+                    </div>
+                    <button type="button" class="btn btn-primary btn-next">Next Step</button>
+                </div>
+                
+                <!-- Step 2: Personal Details -->
+                <div class="modal-step" style="display: none;">
+                    <h3>Step 2: Personal Details</h3>
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" name="name" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" name="email" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" name="phone" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Country</label>
+                        <input type="text" name="country" class="form-input" required>
+                    </div>
+                    <button type="button" class="btn btn-secondary btn-prev">Previous</button>
+                    <button type="button" class="btn btn-primary btn-next">Next Step</button>
+                </div>
+                
+                <!-- Step 3: Preferences -->
+                <div class="modal-step" style="display: none;">
+                    <h3>Step 3: Preferences & Budget</h3>
+                    <div class="form-group">
+                        <label class="form-label">Budget Range (USD)</label>
+                        <select name="budget" class="form-input">
+                            <option value="">Select Budget Range</option>
+                            <option value="1000-2500">$1,000 - $2,500</option>
+                            <option value="2500-5000">$2,500 - $5,000</option>
+                            <option value="5000-10000">$5,000 - $10,000</option>
+                            <option value="10000+">$10,000+</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Special Requests or Comments</label>
+                        <textarea name="comments" class="form-input form-textarea" placeholder="Tell us about any special requirements, dietary restrictions, or specific interests..."></textarea>
+                    </div>
+                    <button type="button" class="btn btn-secondary btn-prev">Previous</button>
+                    <button type="submit" class="btn btn-primary btn-submit">Submit Request</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="about-us.html">About Us</a></li>
+                        <li><a href="about-us.html#team">Meet the Team</a></li>
+                        <li><a href="safari-stories.html">Safari Stories</a></li>
+                        <li><a href="policies.html">Booking Policy</a></li>
+                        <li><a href="policies.html#privacy">Privacy Policy</a></li>
+                        <li><a href="policies.html#terms">Terms of Use</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Destinations</h3>
+                    <ul>
+                        <li><a href="destinations/kenya.html">Kenya</a></li>
+                        <li><a href="destinations/tanzania.html">Tanzania</a></li>
+                        <li><a href="destinations/uganda.html">Uganda</a></li>
+                        <li><a href="destinations/zanzibar.html">Zanzibar</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Safari Planning</h3>
+                    <ul>
+                        <li><a href="safari-packages.html">All Safari Packages</a></li>
+                        <li><a href="our-experiences.html">All Experiences</a></li>
+                        <li><a href="safari-packages.html?experience=wildlife">Wildlife Safaris</a></li>
+                        <li><a href="safari-packages.html?experience=gorilla">Gorilla Trekking</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact & Support</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="mailto:info@cotissafaris.com">info@cotissafaris.com</a></li>
+                        <li><a href="tel:+254737459483">+254 737 459 483</a></li>
+                        <li><a href="tel:+254740033100">+254 740 033 100</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cotis Safaris Ltd. All rights reserved. | Built for authentic African safari experiences.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="btn btn-primary" style="position: fixed; bottom: 20px; right: 20px; display: none; z-index: 1000; border-radius: 50%; width: 50px; height: 50px;">↑</button>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+    
+    <script>
+        // Contact form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Show loading state
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const originalText = submitBtn.textContent;
+            submitBtn.textContent = 'Sending...';
+            submitBtn.disabled = true;
+            
+            // Collect form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Simulate form submission (replace with actual endpoint)
+            setTimeout(() => {
+                console.log('Contact form submitted:', data);
+                
+                // Show success message
+                alert('Thank you for your message! We\'ll get back to you within 24 hours.');
+                
+                // Reset form
+                this.reset();
+                
+                // Reset button
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+            }, 2000);
+        });
+    </script>
+</body>
+</html>

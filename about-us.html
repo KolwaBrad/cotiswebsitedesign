@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Expert Safari Guides & Personalized Service | Cotis Safaris</title>
+    <meta name="description" content="Meet the Cotis Safaris team. Learn about our commitment to personalized service, expertly curated experiences, and authentic African safari adventures.">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="About Us | Cotis Safaris">
+    <meta property="og:description" content="Meet our expert team and learn about our commitment to delivering exceptional safari experiences across East Africa.">
+    <meta property="og:image" content="https://cotissafaris.com/wp-content/uploads/2023/09/Logo-1-Transparent.png">
+    <meta property="og:url" content="https://cotissafaris.com/about-us.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://cotissafaris.com/wp-content/uploads/2023/09/favicon-192x192-1.png">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Additional styles for team section -->
+    <style>
+        .team-member {
+            text-align: center;
+            background: var(--pure-white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--card-shadow);
+            overflow: hidden;
+            transition: var(--transition-smooth);
+        }
+        
+        .team-member:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--card-shadow-hover);
+        }
+        
+        .team-member-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+        
+        .team-member-content {
+            padding: 25px;
+        }
+        
+        .team-member-name {
+            font-size: 1.5rem;
+            color: var(--earthy-brown);
+            margin-bottom: 0.5rem;
+        }
+        
+        .team-member-role {
+            color: var(--savannah-gold);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--savannah-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 24px;
+            color: var(--pure-white);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo-link">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2023/09/Logo-1-Transparent.png" alt="Cotis Safaris Logo" class="logo">
+                </a>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <div class="dropdown">
+                        <a href="#" class="nav-link">Destinations</a>
+                        <div class="dropdown-menu">
+                            <a href="destinations/kenya.html" class="dropdown-item">Kenya</a>
+                            <a href="destinations/tanzania.html" class="dropdown-item">Tanzania</a>
+                            <a href="destinations/uganda.html" class="dropdown-item">Uganda</a>
+                            <a href="destinations/zanzibar.html" class="dropdown-item">Zanzibar</a>
+                        </div>
+                    </div>
+                    <a href="safari-packages.html" class="nav-link">Safari Packages</a>
+                    <a href="our-experiences.html" class="nav-link">Our Experiences</a>
+                    <a href="about-us.html" class="nav-link active">About Us</a>
+                    <a href="safari-stories.html" class="nav-link">Safari Stories</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                    <button class="btn btn-primary" data-modal="quote">Request Quote</button>
+                </nav>
+                
+                <button class="mobile-menu-toggle">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="height: 60vh; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://cotissafaris.com/wp-content/uploads/2023/09/2.jpg') center/cover;">
+        <div class="hero-content">
+            <h1 class="fade-in">Welcome to Cotis Safaris</h1>
+            <p class="fade-in">Your trusted partner for authentic African safari adventures</p>
+        </div>
+    </section>
+
+    <!-- About Us Introduction -->
+    <section class="section" id="about-us">
+        <div class="container">
+            <div class="grid grid-2" style="align-items: center; gap: 60px;">
+                <div class="fade-in">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2023/09/2.jpg" alt="Cotis Safaris Team" style="width: 100%; border-radius: var(--border-radius); box-shadow: var(--card-shadow);">
+                </div>
+                <div class="fade-in">
+                    <h2>Welcome to Cotis Safaris!</h2>
+                    <p>We are a premier tours and travel agency based in Nairobi, Kenya. From thrilling <a href="safari-packages.html?destination=kenya">Safaris in Kenya</a> and Tanzania to the adventure of Chimpanzee Tracking and Gorilla Trekking in Uganda, we curate safari adventures in East Africa.</p>
+                    
+                    <p>Whether you're dreaming of a holiday in Kenya or exploring top Africa safari destinations like <a href="destinations/kenya.html#maasai-mara">Maasai Mara</a>, Serengeti, Amboseli, Ngorongoro, Samburu, Naivasha, Tsavo, Nairobi, Nakuru, and more, we've got you covered.</p>
+                    
+                    <p>Beyond safaris, we cater for other travel needs, including Meetings, Incentives, Conferences, and Exhibitions for corporates and groups.</p>
+                    
+                    <p><strong>Our commitment is to deliver personalized travel experiences that inspire and empower you to explore the beauty of destinations near and far.</strong></p>
+                    
+                    <p>Book a safari with us and embark on an adventure of a lifetime!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section section-sandy" id="why-choose-cotis-safaris">
+        <div class="container">
+            <h2 class="section-title fade-in">Why Choose Cotis Safaris?</h2>
+            <div class="grid grid-2">
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <h3 class="card-title">Personalized Service with Dedicated Care and Transparency</h3>
+                        <p class="card-text">At Cotis Safaris, we believe in fostering trust and open communication. Our dedicated team is committed to providing personalized service, working closely with you to create a tailor-made safari experience that exceeds your expectations. From the initial consultation to the final farewell, we offer transparent communication, ensuring you are fully informed about every aspect of your journey. With a focus on your comfort, safety, and satisfaction, we strive to deliver exceptional service and create lasting memories.</p>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <h3 class="card-title">Expertly Curated Experiences</h3>
+                        <p class="card-text">Cotis Safaris delivers luxury safari and holiday travel, with meticulously crafted itineraries that capture the essence of East Africa. Experience the thrill of Big Five safaris in the Maasai Mara and Serengeti, explore the diverse landscapes of Amboseli, or embark on awe-inspiring chimpanzee tracking and gorilla trekking in Uganda. Each journey is thoughtfully tailored to align with your passions and interests, ensuring a truly unforgettable adventure. Discover the best of curated travel with Cotis Safaris.</p>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <h3 class="card-title">Luxury and Comfort</h3>
+                        <p class="card-text">We understand that a safari should be both adventurous and comfortable. That's why we carefully select accommodations that offer the perfect balance of authenticity and luxury. From premium tented camps that bring you close to nature to luxury lodges with world-class amenities, every stay is designed to enhance your safari experience while ensuring your comfort and relaxation.</p>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <h3 class="card-title">Experienced Local Guides</h3>
+                        <p class="card-text">Our team of expert local guides brings decades of combined experience and intimate knowledge of East Africa's wildlife, landscapes, and cultures. They are passionate storytellers who transform your safari into an educational and deeply enriching adventure. With their keen eyes for spotting wildlife and deep understanding of animal behavior, our guides ensure you have the best possible wildlife viewing experiences while learning about conservation efforts and local communities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Services Section -->
+    <section class="section" id="our-services">
+        <div class="container">
+            <h2 class="section-title fade-in">Our Services</h2>
+            <div class="grid grid-3">
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <div class="service-icon">P</div>
+                        <h3 class="card-title">Holiday Planning</h3>
+                        <p class="card-text">Looking to create your dream vacation? At Cotis Safaris, we build and customize your holiday itinerary to match your needs and desired experiences. Contact us today to start planning your next adventure!</p>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <div class="service-icon">H</div>
+                        <h3 class="card-title">Hotel Reservations</h3>
+                        <p class="card-text">At Cotis Safaris, we take care of all your hotel reservation needs to ensure that your stay is comfortable and unforgettable. Our personalized service guarantees hassle-free booking and accommodation in some of the best locations across the world.</p>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <div class="service-icon">F</div>
+                        <h3 class="card-title">Flight Bookings</h3>
+                        <p class="card-text">We handle all your flight booking requirements, ensuring you get the best routes and prices for your travel. From international flights to domestic connections, we make your journey seamless from start to finish.</p>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <div class="service-icon">S</div>
+                        <h3 class="card-title">Private & Group Safaris</h3>
+                        <p class="card-text">Whether you're traveling solo, as a couple, with family, or in a group, we offer both private and group safari options tailored to your preferences and budget. Experience the wild in comfort and style.</p>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <div class="service-icon">T</div>
+                        <h3 class="card-title">Day Tours & Excursions</h3>
+                        <p class="card-text">Perfect for those with limited time, our day tours and excursions offer incredible wildlife viewing and cultural experiences. Explore national parks, visit local communities, and enjoy guided nature walks.</p>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <div class="service-icon">C</div>
+                        <h3 class="card-title">Team Building & Conferences</h3>
+                        <p class="card-text">Combine business with adventure through our corporate packages. We organize team building activities, conferences, and incentive trips that inspire and motivate while showcasing the beauty of East Africa.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet the Team Section -->
+    <section class="section section-sandy" id="meet-the-team">
+        <div class="container">
+            <h2 class="section-title fade-in">Meet the Team</h2>
+            <p class="section-subtitle fade-in">Our passionate team of safari experts and local guides</p>
+            
+            <div class="grid grid-4">
+                <div class="team-member fade-in">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/WhatsApp-Image-2024-08-28-at-09.18.08-e1724996915231.jpeg" alt="Davis Kotiano" class="team-member-img">
+                    <div class="team-member-content">
+                        <h3 class="team-member-name">Davis Kotiano</h3>
+                        <p class="team-member-role">Co-Founder</p>
+                        <p class="card-text">With over a decade of experience in the safari industry, Davis brings passion and expertise to every adventure. His deep knowledge of East African wildlife and commitment to sustainable tourism makes him an invaluable leader.</p>
+                    </div>
+                </div>
+                
+                <div class="team-member fade-in">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2023/09/Eddy-956x1024-1-e1724996981147.jpg" alt="Eddy Canter" class="team-member-img">
+                    <div class="team-member-content">
+                        <h3 class="team-member-name">Eddy Canter</h3>
+                        <p class="team-member-role">Co-Founder</p>
+                        <p class="card-text">Eddy's entrepreneurial spirit and dedication to customer service have been instrumental in building Cotis Safaris' reputation for excellence. He ensures every client receives personalized attention and unforgettable experiences.</p>
+                    </div>
+                </div>
+                
+                <div class="team-member fade-in">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/WhatsApp-Image-2024-08-28-at-08.43.42-e1724997051368.jpeg" alt="Bradley Junior" class="team-member-img">
+                    <div class="team-member-content">
+                        <h3 class="team-member-name">Bradley Junior</h3>
+                        <p class="team-member-role">Videographer | Graphic Designer</p>
+                        <p class="card-text">Bradley captures the magic of safari adventures through his lens, creating stunning visual content that showcases the beauty of East Africa. His creative expertise helps tell the Cotis Safaris story.</p>
+                    </div>
+                </div>
+                
+                <div class="team-member fade-in">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/WhatsApp-Image-2024-08-29-at-11.54.04.jpeg" alt="Godwin" class="team-member-img">
+                    <div class="team-member-content">
+                        <h3 class="team-member-name">Godwin</h3>
+                        <p class="team-member-role">Tour Guide</p>
+                        <p class="card-text">Godwin's extensive knowledge of wildlife behavior and keen spotting skills make him an exceptional guide. His enthusiasm for conservation and storytelling creates memorable safari experiences for all guests.</p>
+                    </div>
+                </div>
+                
+                <div class="team-member fade-in">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/Corporate-Tours-scaled.jpg" alt="Mike" class="team-member-img">
+                    <div class="team-member-content">
+                        <h3 class="team-member-name">Mike</h3>
+                        <p class="team-member-role">Tour Guide</p>
+                        <p class="card-text">Mike brings years of guiding experience and deep cultural knowledge to every safari. His friendly personality and expertise in bird watching make him a favorite among nature enthusiasts.</p>
+                    </div>
+                </div>
+                
+                <div class="team-member fade-in">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/Bikes-Peponi-scaled.jpg" alt="Zachary" class="team-member-img">
+                    <div class="team-member-content">
+                        <h3 class="team-member-name">Zachary</h3>
+                        <p class="team-member-role">Tour Guide</p>
+                        <p class="card-text">Zachary's passion for wildlife photography and tracking makes him an excellent guide for those seeking the perfect shot. His patience and expertise ensure unforgettable wildlife encounters.</p>
+                    </div>
+                </div>
+                
+                <div class="team-member fade-in">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/self-drive-safaris.jpeg" alt="Joshua" class="team-member-img">
+                    <div class="team-member-content">
+                        <h3 class="team-member-name">Joshua</h3>
+                        <p class="team-member-role">Tour Guide</p>
+                        <p class="card-text">Joshua specializes in cultural tours and community visits, bridging the gap between visitors and local communities. His storytelling abilities and cultural insights enrich every safari experience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="fade-in">Ready to Start Your Safari Adventure?</h2>
+                <p class="section-subtitle fade-in">Let our experienced team create the perfect safari experience for you</p>
+                <div class="fade-in">
+                    <a href="safari-packages.html" class="btn btn-primary" style="margin-right: 20px;">Browse Safari Packages</a>
+                    <button class="btn btn-secondary" data-modal="quote">Request Custom Quote</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Request Modal -->
+    <div id="quote-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2>Request Your Safari Quote</h2>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 33.33%;"></div>
+            </div>
+            
+            <form id="quote-form">
+                <!-- Step 1: Trip Details -->
+                <div class="modal-step">
+                    <h3>Step 1: Trip Details</h3>
+                    <div class="form-group">
+                        <label class="form-label">Preferred Start Date</label>
+                        <input type="date" name="start_date" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Duration (Days)</label>
+                        <select name="duration" class="form-input" required>
+                            <option value="">Select Duration</option>
+                            <option value="3">3 Days</option>
+                            <option value="5">5 Days</option>
+                            <option value="7">7 Days</option>
+                            <option value="10">10 Days</option>
+                            <option value="14">14 Days</option>
+                            <option value="custom">Custom</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Number of Adults</label>
+                        <input type="number" name="adults" class="form-input" min="1" max="20" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Number of Children</label>
+                        <input type="number" name="children" class="form-input" min="0" max="10">
+                    </div>
+                    <button type="button" class="btn btn-primary btn-next">Next Step</button>
+                </div>
+                
+                <!-- Step 2: Personal Details -->
+                <div class="modal-step" style="display: none;">
+                    <h3>Step 2: Personal Details</h3>
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" name="name" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" name="email" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" name="phone" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Country</label>
+                        <input type="text" name="country" class="form-input" required>
+                    </div>
+                    <button type="button" class="btn btn-secondary btn-prev">Previous</button>
+                    <button type="button" class="btn btn-primary btn-next">Next Step</button>
+                </div>
+                
+                <!-- Step 3: Preferences -->
+                <div class="modal-step" style="display: none;">
+                    <h3>Step 3: Preferences & Budget</h3>
+                    <div class="form-group">
+                        <label class="form-label">Budget Range (USD)</label>
+                        <select name="budget" class="form-input">
+                            <option value="">Select Budget Range</option>
+                            <option value="1000-2500">$1,000 - $2,500</option>
+                            <option value="2500-5000">$2,500 - $5,000</option>
+                            <option value="5000-10000">$5,000 - $10,000</option>
+                            <option value="10000+">$10,000+</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Special Requests or Comments</label>
+                        <textarea name="comments" class="form-input form-textarea" placeholder="Tell us about any special requirements, dietary restrictions, or specific interests..."></textarea>
+                    </div>
+                    <button type="button" class="btn btn-secondary btn-prev">Previous</button>
+                    <button type="submit" class="btn btn-primary btn-submit">Submit Request</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="about-us.html">About Us</a></li>
+                        <li><a href="about-us.html#team">Meet the Team</a></li>
+                        <li><a href="safari-stories.html">Safari Stories</a></li>
+                        <li><a href="policies.html">Booking Policy</a></li>
+                        <li><a href="policies.html#privacy">Privacy Policy</a></li>
+                        <li><a href="policies.html#terms">Terms of Use</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Destinations</h3>
+                    <ul>
+                        <li><a href="destinations/kenya.html">Kenya</a></li>
+                        <li><a href="destinations/tanzania.html">Tanzania</a></li>
+                        <li><a href="destinations/uganda.html">Uganda</a></li>
+                        <li><a href="destinations/zanzibar.html">Zanzibar</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Safari Planning</h3>
+                    <ul>
+                        <li><a href="safari-packages.html">All Safari Packages</a></li>
+                        <li><a href="our-experiences.html">All Experiences</a></li>
+                        <li><a href="safari-packages.html?experience=wildlife">Wildlife Safaris</a></li>
+                        <li><a href="safari-packages.html?experience=gorilla">Gorilla Trekking</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact & Support</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="mailto:info@cotissafaris.com">info@cotissafaris.com</a></li>
+                        <li><a href="tel:+254737459483">+254 737 459 483</a></li>
+                        <li><a href="tel:+254740033100">+254 740 033 100</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cotis Safaris Ltd. All rights reserved. | Built for authentic African safari experiences.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="btn btn-primary" style="position: fixed; bottom: 20px; right: 20px; display: none; z-index: 1000; border-radius: 50%; width: 50px; height: 50px;">↑</button>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,512 @@
+﻿Master Prompt for Claude Code: Cotis Safaris Website Redesign
+Project Overview
+You are tasked with building a complete, professional website redesign for Cotis Safaris, a premium tours and safari company based in Nairobi, Kenya. The current website (https://cotissafaris.com/) suffers from inconsistent design, poor information architecture, and broken assets. Your goal is to create a world-class, visually stunning, and highly interactive website that transforms their digital presence into their most powerful marketing asset.
+Critical Context
+* Company: Cotis Safaris - Premium safari tours operator
+* Brand Colors: Primary: #803506 (Earthy Brown), White (#FFFFFF)
+* Target Audience: International travelers seeking authentic, luxury safari experiences in East Africa
+* Key Markets: Kenya, Tanzania, Uganda, Zanzibar
+* Core Value Propositions: Personalized Service, Expertly Curated Experiences, Luxury & Comfort, Experienced Local Guides
+Phase 1: Website Analysis & Data Extraction
+Before writing any code, you MUST:
+1. Crawl the existing website thoroughly:
+
+   * Main pages: Home, About Us, Destinations, Tours & Safaris, Our Experiences, Safari Stories, Contact, Policies
+   * All destination sub-pages: Kenya, Tanzania, Uganda, Zanzibar
+   * ALL individual safari package pages (18+ packages listed at https://cotissafaris.com/tours-safaris/)
+   * Extract ALL text content, preserving formatting for itineraries and descriptions
+   2. Audit all images:
+
+      * Identify and catalog every working image URL from the site
+      * Note: Many images are broken data:image/svg+xml placeholders - you'll need to replace these with contextually appropriate placeholders from Unsplash
+      * Key image locations: About Us (team photos), Our Experiences (activity images), destination pages
+      3. Extract structured data:
+
+         * All safari packages with: title, duration, countries, description, itinerary, inclusions/exclusions, pricing info
+         * All team member profiles from About Us page
+         * All destination descriptions
+         * All experience types and descriptions
+         * Contact information: emails, phone numbers
+         * Blog posts from Safari Stories
+Phase 2: Design System Implementation
+Global CSS (style.css)
+Create a comprehensive design system with:
+Color Palette (use CSS variables):
+:root {
+  --earthy-brown: #803506;
+  --pure-white: #FFFFFF;
+  --sandy-beige: #F7F5F2;
+  --savannah-gold: #D4A017;
+  --acacia-green: #556B2F;
+  --volcanic-rock: #333333;
+}
+
+
+Typography System:
+         * Headings (H1-H3): 'Libre Baskerville', serif - elegant, editorial feel
+         * Body text: 'Roboto', sans-serif - clean, highly readable
+         * Import both from Google Fonts
+Core Components:
+         * Buttons: .btn-primary with Savannah Gold (#D4A017), uppercase text, smooth hover effects with color shift to Earthy Brown, subtle shadow and transform on hover
+         * Cards: White background, 8px border-radius, elegant shadow (0 4px 25px rgba(0,0,0,0.08)), smooth hover lift effect
+         * Forms: Clean inputs with Roboto font, 1px #CCC border, focus state with Earthy Brown accent
+         * Navigation: Sticky header, smooth scroll behavior, mobile-responsive hamburger menu
+Design Principles:
+         * Premium Safari Aesthetic: Evoke "wild beauty," "elegance and ecology"
+         * Modern & Clean: Generous whitespace, clear visual hierarchy
+         * Performance-First: Optimize images, minimize CSS/JS bloat
+         * Mobile-First Responsive: Design for mobile, enhance for desktop
+Phase 3: Information Architecture
+Site Structure:
+Main Navigation (Sticky Header):
+         * Home
+         * Destinations (Dropdown: Kenya, Tanzania, Uganda, Zanzibar)
+         * Safari Packages (Single filterable page)
+         * Our Experiences (Visual grid hub)
+         * About Us
+         * Safari Stories (Blog)
+         * Contact
+         * Request Quote (Primary CTA button - opens modal)
+Footer Navigation (4 columns):
+         * Company: About Us, Meet the Team, Safari Stories
+         * Destinations: All destination links
+         * Safari Planning: All Packages, All Destinations, All Experiences
+         * Support & Legal: Contact, Booking Policy, Privacy Policy, Terms
+         * Contact & Social: Email, phones, social media links
+Key Structural Requirements:
+         * Every safari package must be tagged with: data-country="", data-duration="", data-experience="" for filtering
+         * Create a relational data model where packages link to destinations and experiences
+         * Implement deep linking: experiences should link to filtered safari packages view
+Phase 4: Interactive JavaScript Features (script.js)
+You MUST implement these interactive features:
+1. Hero Video/Cinemagraph
+         * Homepage hero with subtle, auto-playing, looped, muted video background
+         * Fallback to high-quality image for mobile/low-bandwidth
+         * Overlay with headline, subheadline, and primary CTA
+2. Dynamic Safari Package Filtering System
+Critical Feature: Transform the static list of 18+ packages into an interactive discovery tool.
+On /safari-packages.html:
+         * Filter bar with 3 dropdowns: Destination, Duration, Experience
+         * JavaScript reads dropdown values and shows/hides package cards using CSS display property
+         * Smooth animations for filter transitions
+         * "No results" state with helpful message
+         * URL parameters for deep linking (e.g., ?experience=wildlife)
+// Example structure
+function filterPackages() {
+  const destination = document.getElementById('filter-destination').value;
+  const duration = document.getElementById('filter-duration').value;
+  const experience = document.getElementById('filter-experience').value;
+  
+  const cards = document.querySelectorAll('.safari-card');
+  cards.forEach(card => {
+    // Filter logic here
+  });
+}
+
+
+3. Interactive Itinerary Map (Leaflet.js)
+Most Impressive Feature: Parse safari itineraries and plot them on an interactive map.
+For each safari detail page:
+         * Extract location names from day-by-day itinerary
+         * Plot markers on Leaflet.js map
+         * Draw polyline connecting locations in order
+         * Add popup info for each stop
+         * Example: "6-Days Tarangire, Serengeti, Ngorongoro" → Map shows route from Kilimanjaro → Tarangire → Serengeti → Ngorongoro
+// Use Leaflet.js CDN
+function initSafariMap(locations) {
+  // locations = [{lat, lng, name, description}, ...]
+  // Initialize map, add markers, draw route
+}
+
+
+4. Multi-Step Quote Request Modal
+Replace intimidating long form with 3-step modal:
+         * Step 1: Trip details (dates, duration, travelers)
+         * Step 2: Personal info (name, email, phone, country)
+         * Step 3: Preferences (budget, special requests)
+         * Progress bar showing "Step X of 3"
+         * Smooth transitions between steps
+         * Form validation before advancing steps
+5. Image Carousels/Sliders
+Use Swiper.js or vanilla JS slider for:
+         * Homepage testimonials
+         * Safari detail page photo galleries
+         * "Our Experiences" gallery section
+         * Touch-friendly, responsive, with navigation arrows and dots
+6. Additional Interactive Elements:
+         * Smooth scroll navigation
+         * Lazy loading for images
+         * Mobile-friendly hamburger menu with smooth animation
+         * "Back to top" button that appears on scroll
+         * Form validation with helpful error messages
+         * Loading states for any async operations
+Phase 5: Page-by-Page Implementation
+1. index.html (Homepage)
+Structure:
+- Header (sticky navigation)
+- Hero Section (full-screen with video/cinemagraph)
+  - H1: "Discover the Wild Heart of Africa"
+  - H2: "Expertly Curated Safari Adventures in Kenya, Tanzania & Beyond"
+  - CTA: "Explore Our Safaris"
+- Why Choose Us Section (Sandy Beige background)
+  - 2x2 Bento Box Grid:
+    - Personalized Service
+    - Expertly Curated Experiences
+    - Luxury and Comfort
+    - Experienced Local Guides
+- Featured Destinations Section
+  - 4-column grid: Kenya, Tanzania, Uganda, Zanzibar
+  - Each card: Image, title, brief description, "Explore" link
+- Featured Safari Packages Section
+  - Slider with 3-4 popular packages:
+    - "Maasai Mara 3 Days 2 Nights"
+    - "6-Days Tarangire, Serengeti, and Ngorongoro"
+    - "8 Days Gorilla Trekking, Uganda"
+  - Each card: Image, title, duration, country tags, price (if available), "View Details" button
+- Testimonials Section
+  - Slider with testimonials from TripAdvisor/Trust Pilot
+  - Create 3-4 placeholder testimonials with realistic content
+- Footer (4-column layout as specified)
+
+
+2. about-us.html (About Us)
+Structure:
+- Hero Section with company tagline
+- Two-Column Introduction
+  - Left: Company image
+  - Right: "Welcome to Cotis Safaris" text content
+- Our Services Section (3-column grid, Sandy Beige background)
+  - Holiday Planning
+  - Hotel Reservations
+  - Flight Bookings
+  - Private & Group Safaris
+  - Day Tours & Excursions
+  - Team Building & Conferences
+- Meet the Team Section (id="team")
+  - Grid of team member cards:
+    - Davis Kotiano (Co-Founder)
+    - Eddy Canter (Co-Founder)
+    - Bradley Junior (Videographer | Graphic Designer)
+    - Godwin (Tour Guide)
+    - Mike (Tour Guide)
+    - Zachary (Tour Guide)
+    - Joshua (Tour Guide)
+  - Each card: Photo, name, role, brief bio (if available)
+
+
+CRITICAL: Use ONLY the valid .jpeg/.jpg URLs from the About Us page. DO NOT use any data:image/svg+xml placeholders.
+3. safari-packages.html (Safari Packages Hub)
+Most Important Feature Page
+Structure:
+- Hero Section
+  - H1: "Find Your Perfect Safari Adventure"
+  - Subheadline about tailored experiences
+- Filter Bar (sticky on scroll)
+  - Dropdown 1: Filter by Destination (All, Kenya, Tanzania, Uganda, Zanzibar)
+  - Dropdown 2: Filter by Duration (All, 1-3 Days, 4-6 Days, 7-9 Days, 10+ Days)
+  - Dropdown 3: Filter by Experience (All, Wildlife, Gorilla Trekking, Cultural, Beach, Hot Air Balloon, etc.)
+- Package Grid (3-column responsive)
+  - Generate cards for ALL 18+ packages from tours-safaris page
+  - Each card must have data attributes:
+    - data-country="kenya"
+    - data-duration="3"
+    - data-experience="wildlife cultural"
+  - Card content:
+    - Image (use placeholder if broken)
+    - Title
+    - Duration badge
+    - Country tag
+    - Experience tags
+    - Brief description (first 100 chars)
+    - Price (if available)
+    - "View Details" button
+
+
+Package Data to Extract (from https://cotissafaris.com/tours-safaris/):
+         * Maasai Mara 3 Days 2 Nights
+         * 6-Days Tarangire, Serengeti, and Ngorongoro Safari Adventure
+         * 8 Days Gorilla Trekking, Chimpanzee Tracking and Tree Climbing Lions of Uganda
+         * [ALL OTHER PACKAGES - extract complete list]
+4. safari-detail.html (Template for Individual Safaris)
+Structure:
+- Hero Section (full-width image)
+  - Package title overlay
+  - Duration, price, quick info badges
+- Main Content (Two-column layout)
+  - LEFT COLUMN:
+    - Overview section with rich description
+    - TABBED INTERFACE:
+      - Tab 1: Detailed Itinerary (day-by-day breakdown)
+      - Tab 2: Interactive Route Map (Leaflet.js map)
+      - Tab 3: Inclusions & Exclusions (two-column layout)
+    - Photo Gallery (if images available)
+  - RIGHT COLUMN (Sticky Sidebar):
+    - Package highlights box
+    - Key details (duration, group size, difficulty)
+    - "Request a Quote" button (opens modal)
+    - "Download Itinerary" button
+    - Share buttons
+
+
+Create individual pages for key safaris:
+         * maasai-mara-3-days.html
+         * tanzania-6-days.html
+         * uganda-gorilla-8-days.html
+         * [Template for others]
+Extract full content from each package page including complete itineraries, inclusions, exclusions, pricing.
+5. our-experiences.html (Experiences Hub)
+Structure:
+- Hero Section
+  - H1: "Choose Your Adventure Style"
+  - Inspirational subheadline
+- Experience Grid (3-column masonry-style)
+  - Generate cards for ALL 13+ experiences from Our Experiences page:
+    - Hot Air Balloon Safaris
+    - Cultural Heritage Tours
+    - Wildlife Safaris
+    - Walking Safaris
+    - Bike Riding Tours
+    - Dhow Cruise Excursions
+    - Family Safaris
+    - Bird Watching Expeditions
+    - Photographic Safaris
+    - Self-Drive Adventures
+    - School Trip Programs
+    - Corporate Events & Team Building
+    - Hiking & Mountain Trekking
+  - Each card:
+    - High-quality image
+    - Experience title
+    - Compelling description (from website)
+    - "View Safaris" button (links to filtered packages page)
+
+
+6. destinations/*.html (Individual Destination Pages)
+Create pages for:
+         * kenya.html
+         * tanzania.html
+         * uganda.html
+         * zanzibar.html
+Structure (same for all):
+- Hero Section (stunning destination image)
+  - Destination name
+  - Tagline/quick description
+- Introduction Section (two-column)
+  - Rich destination description
+  - Key highlights list
+- Highlights Grid (3-4 columns)
+  - Top parks/attractions with images
+  - Example for Kenya: Maasai Mara, Amboseli, Samburu, Lake Naivasha, Diani Beach
+- Safari Packages Section
+  - Grid of packages available in this destination
+  - Dynamic filtering from main packages database
+- Practical Information Section
+  - Best time to visit
+  - Getting there
+  - Visa requirements
+  - Currency info
+- CTA Section
+  - "Plan Your [Destination] Safari" button
+
+
+7. contact.html (Contact Page)
+Structure:
+- Hero Section
+  - H1: "Let's Plan Your Dream Safari"
+- Two-Column Layout:
+  - LEFT: Contact Information
+    - Email: info@cotissafaris.com
+    - Phones: +254737459483, +254740033100
+    - Office Location:
+      Cotis Safaris Ltd.
+      [Address - if not found, use placeholder with note]
+      Nairobi, Kenya
+    - Business Hours
+    - Social Media Links
+  - RIGHT: Simple Contact Form
+    - Name, Email, Phone, Subject, Message
+    - NOT the full quote form (that's in the modal)
+    - Send button
+- Map Section
+  - Embed Google Map (if address available) or placeholder
+
+
+8. policies.html (Policies Page)
+Structure:
+- Hero: "Company Policies"
+- Single-column, clean text layout:
+  - Section: Booking and Cancellation Policy (id="booking")
+    - All policy text from website
+  - Section: Privacy Policy (id="privacy")
+    - All privacy policy text
+  - Section: Terms of Use (id="terms")
+    - All terms text
+- Clean typography, high readability
+- Table of contents with jump links at top
+
+
+9. safari-stories.html (Blog)
+Structure:
+- Hero: "Safari Stories & Travel Inspiration"
+- Blog post grid (2-3 columns)
+  - Extract all posts from Safari Stories page
+  - Each card:
+    - Featured image
+    - Post title
+    - Excerpt
+    - Author, date
+    - "Read More" link
+- Sidebar (on desktop):
+  - Recent posts
+  - Categories
+  - Social media
+
+
+Phase 6: Asset Management Strategy
+Image Handling Protocol:
+Valid Images (use as-is):
+         * Logo: https://cotissafaris.com/wp-content/uploads/2023/09/Logo-1-Transparent.png
+         * About Us images (team photos - extract all URLs)
+         * Our Experiences images (extract all 13+ activity images)
+         * Destination images (extract all working images from Kenya, Tanzania, Uganda, Zanzibar pages)
+         * Blog images (extract from Safari Stories)
+Broken Images (use contextual Unsplash placeholders): For every data:image/svg+xml or missing image, replace with:
+https://source.unsplash.com/1200x800/?[contextual-keywords]
+
+
+Examples:
+         * Maasai Mara safari: ?maasai-mara,lion,safari
+         * Serengeti safari: ?serengeti,elephant,tanzania
+         * Gorilla trekking: ?mountain-gorilla,uganda,jungle
+         * Zanzibar beach: ?zanzibar,beach,tropical
+         * Hot air balloon: ?hot-air-balloon,savannah,sunrise
+Image Optimization:
+         * Use appropriate dimensions for context (hero: 1920x1080, cards: 800x600, thumbnails: 400x300)
+         * Add loading="lazy" for all images except hero
+         * Include descriptive alt text for SEO and accessibility
+Phase 7: Content Extraction Checklist
+Before completing the project, verify you've extracted and included:
+From About Us:
+         * [ ] Welcome message and company description
+         * [ ] All 4 value propositions (Personalized Service, Expertly Curated, Luxury, Local Guides)
+         * [ ] All 6 services (Holiday Planning, Hotel Reservations, Flight Bookings, Private Safaris, Day Tours, Team Building)
+         * [ ] All 7 team member profiles with photos, names, roles
+From Tours & Safaris:
+         * [ ] Complete list of all 18+ safari packages
+         * [ ] For EACH package: title, duration, countries, brief description, URL to detail page
+         * [ ] Testimonial quotes (TripAdvisor, Trust Pilot)
+From Individual Safari Pages:
+         * [ ] Full itinerary (day-by-day)
+         * [ ] Complete inclusions list
+         * [ ] Complete exclusions list
+         * [ ] Pricing information (if available)
+         * [ ] All location names for mapping
+From Our Experiences:
+         * [ ] All 13+ experience types with descriptions and images
+         * [ ] Gallery images from "Peek Into Our Gallery"
+From Destinations:
+         * [ ] Kenya: Full description + all highlights (Maasai Mara, Amboseli, Samburu, Lake Naivasha, Diani)
+         * [ ] Tanzania: Full description + all highlights (Serengeti, Kilimanjaro, Tarangire, Ngorongoro)
+         * [ ] Uganda: Full description + all highlights
+         * [ ] Zanzibar: Full description + all highlights
+From Policies:
+         * [ ] Complete booking and cancellation policy
+         * [ ] Complete privacy policy
+         * [ ] Complete terms of use
+From Contact/Footer:
+         * [ ] Email: info@cotissafaris.com
+         * [ ] Phones: +254737459483, +254740033100
+         * [ ] Social media links (if available)
+From Safari Stories:
+         * [ ] All blog post titles, excerpts, images, links
+Phase 8: Technical Requirements
+Performance:
+         * Minify CSS and JavaScript for production
+         * Optimize all images (compress without quality loss)
+         * Implement lazy loading for images
+         * Use CSS containment for better rendering
+         * Minimize external dependencies
+Accessibility:
+         * Semantic HTML5 structure
+         * Proper heading hierarchy (H1 → H2 → H3)
+         * Descriptive alt text for all images
+         * ARIA labels for interactive elements
+         * Keyboard navigation support
+         * Sufficient color contrast (test against WCAG AA)
+SEO:
+         * Meta descriptions for all pages
+         * Open Graph tags for social sharing
+         * Structured data (JSON-LD) for business info
+         * XML sitemap
+         * Robots.txt
+Browser Support:
+         * Modern browsers (Chrome, Firefox, Safari, Edge - last 2 versions)
+         * Graceful degradation for older browsers
+         * Mobile-first responsive design
+         * Touch-friendly interactive elements (min 44x44px tap targets)
+Code Quality:
+         * Clean, commented code
+         * Consistent naming conventions (kebab-case for CSS, camelCase for JS)
+         * Modular CSS (use BEM or similar methodology)
+Organized file structure:
+/├── index.html├── about-us.html├── safari-packages.html├── our-experiences.html├── contact.html├── policies.html├── safari-stories.html├── destinations/│   ├── kenya.html│   ├── tanzania.html│   ├── uganda.html│   └── zanzibar.html├── safaris/│   ├── maasai-mara-3-days.html│   ├── tanzania-6-days.html│   └── [other-safaris].html├── css/│   └── style.css├── js/│   └── script.js└── assets/    └── images/
+         * Phase 9: Testing & Quality Assurance
+Before delivering, test:
+         * [ ] All navigation links work correctly
+         * [ ] Safari package filtering works on all filter combinations
+         * [ ] Interactive map loads and displays routes correctly
+         * [ ] Multi-step modal progresses smoothly, validates inputs
+         * [ ] All carousels/sliders work on mobile and desktop
+         * [ ] Forms validate properly and show helpful error messages
+         * [ ] Mobile menu works correctly
+         * [ ] All images load (no broken images)
+         * [ ] Page loads quickly (under 3 seconds)
+         * [ ] Responsive design works at all breakpoints (320px to 1920px+)
+         * [ ] Cross-browser compatibility
+         * [ ] Accessibility with screen reader
+Phase 10: Final Deliverables
+Provide:
+         1. Complete codebase with all HTML, CSS, and JavaScript files
+         2. Documentation including:
+         * Setup instructions
+         * File structure explanation
+         * How to add new safari packages
+         * How to update content
+         * Image optimization guidelines
+         3. Asset inventory listing all images used and their sources
+         4. Missing content report noting any data that couldn't be extracted from the website
+         5. Recommendations for future enhancements
+Success Criteria
+This project succeeds when:
+         * ✅ Website is visually stunning with consistent, premium safari aesthetic
+         * ✅ All 18+ safari packages are displayed and filterable
+         * ✅ Interactive map enhances safari detail pages
+         * ✅ Navigation is intuitive and user-friendly
+         * ✅ Mobile experience is excellent
+         * ✅ Load time is fast (< 3 seconds)
+         * ✅ All data from original site is preserved and better organized
+         * ✅ Site conveys professionalism and inspires trust
+         * ✅ Clear conversion paths lead to quote requests
+________________
+
+
+CRITICAL INSTRUCTIONS FOR EXECUTION:
+         1. START BY CRAWLING THE WEBSITE: Before writing any code, systematically visit and extract data from every page mentioned above. Create a data inventory document.
+
+         2. BUILD INCREMENTALLY:
+
+            * Phase 1: Set up file structure, create CSS design system
+            * Phase 2: Build homepage
+            * Phase 3: Build about and contact pages
+            * Phase 4: Build safari packages hub with filtering
+            * Phase 5: Build safari detail pages with maps
+            * Phase 6: Build experiences and destinations pages
+            * Phase 7: Add all JavaScript interactivity
+            * Phase 8: Polish, optimize, test
+            3. PRIORITIZE QUALITY OVER SPEED: This is a complete website redesign. Take time to implement features properly, write clean code, and ensure everything works beautifully.
+
+            4. HANDLE MISSING DATA GRACEFULLY: If any data can't be extracted, use realistic placeholders and clearly mark them for future update.
+
+            5. BE CREATIVE WHERE APPROPRIATE: Use the research document's insights about luxury travel websites, but make design decisions that serve the specific brand and user needs.
+
+BEGIN BY CONFIRMING YOU UNDERSTAND THE SCOPE, THEN PROCEED WITH WEBSITE CRAWLING AND DATA EXTRACTION.

@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safari Packages | Customized Tours in Kenya, Tanzania, Uganda | Cotis Safaris</title>
+    <meta name="description" content="Discover our complete collection of safari packages. Filter by destination, duration, and experience type to find your perfect African adventure.">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Safari Packages | Cotis Safaris">
+    <meta property="og:description" content="Browse our complete collection of safari packages across Kenya, Tanzania, Uganda & Zanzibar.">
+    <meta property="og:image" content="https://cotissafaris.com/wp-content/uploads/2023/09/Logo-1-Transparent.png">
+    <meta property="og:url" content="https://cotissafaris.com/safari-packages.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://cotissafaris.com/wp-content/uploads/2023/09/favicon-192x192-1.png">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Additional styles for filtering -->
+    <style>
+        .filter-bar {
+            position: sticky;
+            top: 80px;
+            z-index: 100;
+            margin-bottom: 40px;
+        }
+        
+        .no-results {
+            text-align: center;
+            padding: 60px 20px;
+            background: var(--sandy-beige);
+            border-radius: var(--border-radius);
+            margin: 40px 0;
+        }
+        
+        .no-results h3 {
+            color: var(--earthy-brown);
+            margin-bottom: 1rem;
+        }
+        
+        .safari-card {
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+        
+        .safari-card.hidden {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo-link">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2023/09/Logo-1-Transparent.png" alt="Cotis Safaris Logo" class="logo">
+                </a>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <div class="dropdown">
+                        <a href="#" class="nav-link">Destinations</a>
+                        <div class="dropdown-menu">
+                            <a href="destinations/kenya.html" class="dropdown-item">Kenya</a>
+                            <a href="destinations/tanzania.html" class="dropdown-item">Tanzania</a>
+                            <a href="destinations/uganda.html" class="dropdown-item">Uganda</a>
+                            <a href="destinations/zanzibar.html" class="dropdown-item">Zanzibar</a>
+                        </div>
+                    </div>
+                    <a href="safari-packages.html" class="nav-link active">Safari Packages</a>
+                    <a href="our-experiences.html" class="nav-link">Our Experiences</a>
+                    <a href="about-us.html" class="nav-link">About Us</a>
+                    <a href="safari-stories.html" class="nav-link">Safari Stories</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                    <button class="btn btn-primary" data-modal="quote">Request Quote</button>
+                </nav>
+                
+                <button class="mobile-menu-toggle">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="height: 60vh; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://source.unsplash.com/1920x1080/?african-safari,wildlife,adventure') center/cover;">
+        <div class="hero-content">
+            <h1 class="fade-in">Find Your Perfect Safari Adventure</h1>
+            <p class="fade-in">Discover handcrafted safari experiences across Kenya, Tanzania, Uganda & Zanzibar</p>
+        </div>
+    </section>
+
+    <!-- Safari Packages Section -->
+    <section class="section">
+        <div class="container">
+            <!-- Filter Bar -->
+            <div class="filter-bar">
+                <h3 style="margin-bottom: 20px; color: var(--earthy-brown);">Filter Safari Packages</h3>
+                <div style="display: flex; gap: 20px; flex-wrap: wrap; align-items: center;">
+                    <div>
+                        <label for="filter-destination" style="display: block; margin-bottom: 5px; font-weight: 600;">Destination</label>
+                        <select id="filter-destination" class="filter-select">
+                            <option value="all">All Destinations</option>
+                            <option value="kenya">Kenya</option>
+                            <option value="tanzania">Tanzania</option>
+                            <option value="uganda">Uganda</option>
+                            <option value="zanzibar">Zanzibar</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label for="filter-duration" style="display: block; margin-bottom: 5px; font-weight: 600;">Duration</label>
+                        <select id="filter-duration" class="filter-select">
+                            <option value="all">All Durations</option>
+                            <option value="1-3">1-3 Days</option>
+                            <option value="4-6">4-6 Days</option>
+                            <option value="7-9">7-9 Days</option>
+                            <option value="10+">10+ Days</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label for="filter-experience" style="display: block; margin-bottom: 5px; font-weight: 600;">Experience</label>
+                        <select id="filter-experience" class="filter-select">
+                            <option value="all">All Experiences</option>
+                            <option value="wildlife">Wildlife Safari</option>
+                            <option value="gorilla">Gorilla Trekking</option>
+                            <option value="cultural">Cultural Tours</option>
+                            <option value="beach">Beach Holiday</option>
+                            <option value="balloon">Hot Air Balloon</option>
+                            <option value="walking">Walking Safari</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Safari Packages Grid -->
+            <div class="grid grid-3" id="safari-packages-grid">
+                <!-- Maasai Mara 3 Days -->
+                <div class="safari-card fade-in" data-country="kenya" data-duration="3" data-experience="wildlife cultural">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/Wildlife-Safari-Credit-Elewana-Tortilis-Camp-scaled.jpeg" alt="Maasai Mara Safari" class="safari-card-img" loading="lazy">
+                    <div class="safari-card-content">
+                        <h3 class="safari-card-title">Maasai Mara 3 Days 2 Nights</h3>
+                        <div class="safari-card-meta">
+                            <span class="safari-tag duration">3 Days</span>
+                            <span class="safari-tag country">Kenya</span>
+                            <span class="safari-tag">Wildlife</span>
+                            <span class="safari-tag">Cultural</span>
+                        </div>
+                        <p class="card-text">Experience the world-famous Maasai Mara National Reserve, home to the Great Migration and abundant wildlife including the Big Five.</p>
+                        <a href="safaris/maasai-mara-3-days.html" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Tanzania 6 Days -->
+                <div class="safari-card fade-in" data-country="tanzania" data-duration="6" data-experience="wildlife">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/Hot-Air-Balloon-Safaris.jpg" alt="Tanzania Safari" class="safari-card-img" loading="lazy">
+                    <div class="safari-card-content">
+                        <h3 class="safari-card-title">6-Days Tarangire, Serengeti & Ngorongoro</h3>
+                        <div class="safari-card-meta">
+                            <span class="safari-tag duration">6 Days</span>
+                            <span class="safari-tag country">Tanzania</span>
+                            <span class="safari-tag">Wildlife</span>
+                        </div>
+                        <p class="card-text">Explore Tanzania's northern circuit including the endless plains of Serengeti and the wildlife-rich Ngorongoro Crater.</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Uganda Gorilla Trekking -->
+                <div class="safari-card fade-in" data-country="uganda" data-duration="8" data-experience="gorilla wildlife">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/01/grace-nandi-GQ-i3vYdsEU-unsplash.jpg" alt="Uganda Gorilla Trekking" class="safari-card-img" loading="lazy">
+                    <div class="safari-card-content">
+                        <h3 class="safari-card-title">8 Days Gorilla Trekking Uganda</h3>
+                        <div class="safari-card-meta">
+                            <span class="safari-tag duration">8 Days</span>
+                            <span class="safari-tag country">Uganda</span>
+                            <span class="safari-tag">Gorilla Trekking</span>
+                        </div>
+                        <p class="card-text">An unforgettable journey to encounter mountain gorillas in their natural habitat, combined with chimpanzee tracking.</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Kenya 5 Days -->
+                <div class="safari-card fade-in" data-country="kenya" data-duration="5" data-experience="wildlife">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2023/09/diani.jpg" alt="Kenya Safari" class="safari-card-img" loading="lazy">
+                    <div class="safari-card-content">
+                        <h3 class="safari-card-title">5 Days Nairobi, Nakuru & Maasai Mara</h3>
+                        <div class="safari-card-meta">
+                            <span class="safari-tag duration">5 Days</span>
+                            <span class="safari-tag country">Kenya</span>
+                            <span class="safari-tag">Wildlife</span>
+                        </div>
+                        <p class="card-text">A perfect introduction to Kenya's wildlife, from the flamingos of Lake Nakuru to the Big Five of Maasai Mara.</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Uganda Flying Safari -->
+                <div class="safari-card fade-in" data-country="uganda" data-duration="6" data-experience="gorilla wildlife">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/Hiking-Adventures-scaled.jpeg" alt="Uganda Flying Safari" class="safari-card-img" loading="lazy">
+                    <div class="safari-card-content">
+                        <h3 class="safari-card-title">6 Days Uganda Flying Safari</h3>
+                        <div class="safari-card-meta">
+                            <span class="safari-tag duration">6 Days</span>
+                            <span class="safari-tag country">Uganda</span>
+                            <span class="safari-tag">Gorilla Trekking</span>
+                        </div>
+                        <p class="card-text">Experience Uganda's highlights with convenient flights, including gorilla trekking and wildlife viewing.</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Kenya Extended Safari -->
+                <div class="safari-card fade-in" data-country="kenya" data-duration="11" data-experience="wildlife cultural">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/Cultural-Tours-Sancturary-Olonana.jpeg" alt="Kenya Extended Safari" class="safari-card-img" loading="lazy">
+                    <div class="safari-card-content">
+                        <h3 class="safari-card-title">11 Days Amboseli, Maasai Mara & More</h3>
+                        <div class="safari-card-meta">
+                            <span class="safari-tag duration">11 Days</span>
+                            <span class="safari-tag country">Kenya</span>
+                            <span class="safari-tag">Wildlife</span>
+                            <span class="safari-tag">Cultural</span>
+                        </div>
+                        <p class="card-text">Comprehensive Kenya safari covering Amboseli, Maasai Mara, Naivasha, Nakuru, Ol Pejeta, and Samburu.</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Kenya Bush & Beach -->
+                <div class="safari-card fade-in" data-country="kenya" data-duration="8" data-experience="wildlife beach">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/Family-Safaris-scaled.jpg" alt="Kenya Bush & Beach" class="safari-card-img" loading="lazy">
+                    <div class="safari-card-content">
+                        <h3 class="safari-card-title">8 Days Kenya Safari & Beach Holiday</h3>
+                        <div class="safari-card-meta">
+                            <span class="safari-tag duration">8 Days</span>
+                            <span class="safari-tag country">Kenya</span>
+                            <span class="safari-tag">Wildlife</span>
+                            <span class="safari-tag">Beach</span>
+                        </div>
+                        <p class="card-text">Perfect combination of thrilling safari adventure and relaxing beach holiday on Kenya's beautiful coast.</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Nairobi & Mombasa -->
+                <div class="safari-card fade-in" data-country="kenya" data-duration="5" data-experience="cultural beach">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/Dhow-cruise-excursion-Hemingways-scaled.jpg" alt="Nairobi Mombasa" class="safari-card-img" loading="lazy">
+                    <div class="safari-card-content">
+                        <h3 class="safari-card-title">Nairobi City & Mombasa 5 Days</h3>
+                        <div class="safari-card-meta">
+                            <span class="safari-tag duration">5 Days</span>
+                            <span class="safari-tag country">Kenya</span>
+                            <span class="safari-tag">Cultural</span>
+                            <span class="safari-tag">Beach</span>
+                        </div>
+                        <p class="card-text">Explore Kenya's vibrant capital city and historic coastal town with beautiful beaches and rich Swahili culture.</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Tsavo Safari -->
+                <div class="safari-card fade-in" data-country="kenya" data-duration="3" data-experience="wildlife">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/Bird-Watching.jpeg" alt="Tsavo Safari" class="safari-card-img" loading="lazy">
+                    <div class="safari-card-content">
+                        <h3 class="safari-card-title">3 Days Tsavo East & Tsavo West</h3>
+                        <div class="safari-card-meta">
+                            <span class="safari-tag duration">3 Days</span>
+                            <span class="safari-tag country">Kenya</span>
+                            <span class="safari-tag">Wildlife</span>
+                        </div>
+                        <p class="card-text">Discover Kenya's largest national park, famous for its red elephants and diverse landscapes.</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Flying Safari Kenya -->
+                <div class="safari-card fade-in" data-country="kenya" data-duration="7" data-experience="wildlife balloon">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/Photographic-Safaris-1.png" alt="Flying Safari Kenya" class="safari-card-img" loading="lazy">
+                    <div class="safari-card-content">
+                        <h3 class="safari-card-title">7 Days Amboseli, Samburu & Maasai Mara Flying Safari</h3>
+                        <div class="safari-card-meta">
+                            <span class="safari-tag duration">7 Days</span>
+                            <span class="safari-tag country">Kenya</span>
+                            <span class="safari-tag">Wildlife</span>
+                            <span class="safari-tag">Hot Air Balloon</span>
+                        </div>
+                        <p class="card-text">Luxury flying safari with hot air balloon experience over the Maasai Mara savannah.</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Zanzibar Holiday -->
+                <div class="safari-card fade-in" data-country="zanzibar" data-duration="7" data-experience="beach cultural">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/Romantic-Safari-Loisaba-Tented-Camp.jpeg" alt="Zanzibar Holiday" class="safari-card-img" loading="lazy">
+                    <div class="safari-card-content">
+                        <h3 class="safari-card-title">Ultimate Tanzanian Safari & Zanzibar Retreat</h3>
+                        <div class="safari-card-meta">
+                            <span class="safari-tag duration">7 Days</span>
+                            <span class="safari-tag country">Zanzibar</span>
+                            <span class="safari-tag">Beach</span>
+                            <span class="safari-tag">Cultural</span>
+                        </div>
+                        <p class="card-text">Perfect combination of Tanzania safari adventure followed by relaxation on Zanzibar's pristine beaches.</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Walking Safari -->
+                <div class="safari-card fade-in" data-country="kenya" data-duration="4" data-experience="walking wildlife">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/Walking-Safaris-1.png" alt="Walking Safari" class="safari-card-img" loading="lazy">
+                    <div class="safari-card-content">
+                        <h3 class="safari-card-title">4 Days Walking Safari Experience</h3>
+                        <div class="safari-card-meta">
+                            <span class="safari-tag duration">4 Days</span>
+                            <span class="safari-tag country">Kenya</span>
+                            <span class="safari-tag">Walking Safari</span>
+                            <span class="safari-tag">Wildlife</span>
+                        </div>
+                        <p class="card-text">Get up close with nature on foot, guided by expert Maasai guides in Kenya's conservancies.</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- No Results Message -->
+            <div id="no-results" class="no-results" style="display: none;">
+                <h3>No safaris match your current filters</h3>
+                <p>Try adjusting your filter criteria or <a href="#" onclick="resetFilters()" style="color: var(--earthy-brown); font-weight: 600;">reset all filters</a> to see all available packages.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Request Modal -->
+    <div id="quote-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2>Request Your Safari Quote</h2>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 33.33%;"></div>
+            </div>
+            
+            <form id="quote-form">
+                <!-- Step 1: Trip Details -->
+                <div class="modal-step">
+                    <h3>Step 1: Trip Details</h3>
+                    <div class="form-group">
+                        <label class="form-label">Preferred Start Date</label>
+                        <input type="date" name="start_date" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Duration (Days)</label>
+                        <select name="duration" class="form-input" required>
+                            <option value="">Select Duration</option>
+                            <option value="3">3 Days</option>
+                            <option value="5">5 Days</option>
+                            <option value="7">7 Days</option>
+                            <option value="10">10 Days</option>
+                            <option value="14">14 Days</option>
+                            <option value="custom">Custom</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Number of Adults</label>
+                        <input type="number" name="adults" class="form-input" min="1" max="20" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Number of Children</label>
+                        <input type="number" name="children" class="form-input" min="0" max="10">
+                    </div>
+                    <button type="button" class="btn btn-primary btn-next">Next Step</button>
+                </div>
+                
+                <!-- Step 2: Personal Details -->
+                <div class="modal-step" style="display: none;">
+                    <h3>Step 2: Personal Details</h3>
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" name="name" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" name="email" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" name="phone" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Country</label>
+                        <input type="text" name="country" class="form-input" required>
+                    </div>
+                    <button type="button" class="btn btn-secondary btn-prev">Previous</button>
+                    <button type="button" class="btn btn-primary btn-next">Next Step</button>
+                </div>
+                
+                <!-- Step 3: Preferences -->
+                <div class="modal-step" style="display: none;">
+                    <h3>Step 3: Preferences & Budget</h3>
+                    <div class="form-group">
+                        <label class="form-label">Budget Range (USD)</label>
+                        <select name="budget" class="form-input">
+                            <option value="">Select Budget Range</option>
+                            <option value="1000-2500">$1,000 - $2,500</option>
+                            <option value="2500-5000">$2,500 - $5,000</option>
+                            <option value="5000-10000">$5,000 - $10,000</option>
+                            <option value="10000+">$10,000+</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Special Requests or Comments</label>
+                        <textarea name="comments" class="form-input form-textarea" placeholder="Tell us about any special requirements, dietary restrictions, or specific interests..."></textarea>
+                    </div>
+                    <button type="button" class="btn btn-secondary btn-prev">Previous</button>
+                    <button type="submit" class="btn btn-primary btn-submit">Submit Request</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="about-us.html">About Us</a></li>
+                        <li><a href="about-us.html#team">Meet the Team</a></li>
+                        <li><a href="safari-stories.html">Safari Stories</a></li>
+                        <li><a href="policies.html">Booking Policy</a></li>
+                        <li><a href="policies.html#privacy">Privacy Policy</a></li>
+                        <li><a href="policies.html#terms">Terms of Use</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Destinations</h3>
+                    <ul>
+                        <li><a href="destinations/kenya.html">Kenya</a></li>
+                        <li><a href="destinations/tanzania.html">Tanzania</a></li>
+                        <li><a href="destinations/uganda.html">Uganda</a></li>
+                        <li><a href="destinations/zanzibar.html">Zanzibar</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Safari Planning</h3>
+                    <ul>
+                        <li><a href="safari-packages.html">All Safari Packages</a></li>
+                        <li><a href="our-experiences.html">All Experiences</a></li>
+                        <li><a href="safari-packages.html?experience=wildlife">Wildlife Safaris</a></li>
+                        <li><a href="safari-packages.html?experience=gorilla">Gorilla Trekking</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact & Support</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="mailto:info@cotissafaris.com">info@cotissafaris.com</a></li>
+                        <li><a href="tel:+254737459483">+254 737 459 483</a></li>
+                        <li><a href="tel:+254740033100">+254 740 033 100</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cotis Safaris Ltd. All rights reserved. | Built for authentic African safari experiences.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="btn btn-primary" style="position: fixed; bottom: 20px; right: 20px; display: none; z-index: 1000; border-radius: 50%; width: 50px; height: 50px;">↑</button>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+    
+    <script>
+        // Reset filters function
+        function resetFilters() {
+            document.getElementById('filter-destination').value = 'all';
+            document.getElementById('filter-duration').value = 'all';
+            document.getElementById('filter-experience').value = 'all';
+            
+            // Trigger filter update
+            const event = new Event('change');
+            document.getElementById('filter-destination').dispatchEvent(event);
+        }
+    </script>
+</body>
+</html>

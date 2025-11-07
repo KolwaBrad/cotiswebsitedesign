@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotis Safaris | Premium Kenya, Tanzania & Uganda Safari Tours</title>
+    <meta name="description" content="Experience authentic African safari adventures with Cotis Safaris. Expert-guided tours in Kenya, Tanzania, Uganda & Zanzibar. Personalized service, luxury comfort.">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Cotis Safaris | Premium African Safari Tours">
+    <meta property="og:description" content="Discover the wild heart of Africa with expertly curated safari adventures in Kenya, Tanzania, Uganda & Zanzibar.">
+    <meta property="og:image" content="https://cotissafaris.com/wp-content/uploads/2023/09/Logo-1-Transparent.png">
+    <meta property="og:url" content="https://cotissafaris.com">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://cotissafaris.com/wp-content/uploads/2023/09/favicon-192x192-1.png">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Leaflet CSS for maps -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo-link">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2023/09/Logo-1-Transparent.png" alt="Cotis Safaris Logo" class="logo">
+                </a>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <div class="dropdown">
+                        <a href="#" class="nav-link">Destinations</a>
+                        <div class="dropdown-menu">
+                            <a href="destinations/kenya.html" class="dropdown-item">Kenya</a>
+                            <a href="destinations/tanzania.html" class="dropdown-item">Tanzania</a>
+                            <a href="destinations/uganda.html" class="dropdown-item">Uganda</a>
+                            <a href="destinations/zanzibar.html" class="dropdown-item">Zanzibar</a>
+                        </div>
+                    </div>
+                    <a href="safari-packages.html" class="nav-link">Safari Packages</a>
+                    <a href="#" class="nav-link">Our Experiences</a>
+                    <a href="about-us.html" class="nav-link">About Us</a>
+                    <a href="#" class="nav-link">Safari Stories</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                    <button class="btn btn-primary" data-modal="quote">Request Quote</button>
+                </nav>
+                
+                <button class="mobile-menu-toggle">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">Discover the Wild Heart of Africa</h1>
+            <p class="fade-in">Expertly Curated Safari Adventures in Kenya, Tanzania & Beyond</p>
+            <a href="safari-packages.html" class="btn btn-primary fade-in">Explore Our Safaris</a>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section section-sandy">
+        <div class="container">
+            <h2 class="section-title fade-in">Why Choose Cotis Safaris?</h2>
+            <div class="grid grid-2">
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <h3 class="card-title">Personalized Service with Dedicated Care</h3>
+                        <p class="card-text">At Cotis Safaris, we believe in fostering trust and open communication. Our dedicated team is committed to providing personalized service, working closely with you to create a tailor-made safari experience that exceeds your expectations.</p>
+                    </div>
+                </div>
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <h3 class="card-title">Expertly Curated Experiences</h3>
+                        <p class="card-text">Cotis Safaris delivers luxury safari and holiday travel, with meticulously crafted itineraries that capture the essence of East Africa. Experience the thrill of Big Five safaris in the Maasai Mara and Serengeti.</p>
+                    </div>
+                </div>
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <h3 class="card-title">Luxury and Comfort</h3>
+                        <p class="card-text">We ensure your safari experience combines adventure with comfort. From luxury lodges to premium camping, every accommodation is carefully selected to provide the perfect balance of authenticity and luxury.</p>
+                    </div>
+                </div>
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <h3 class="card-title">Experienced Local Guides</h3>
+                        <p class="card-text">Our expert local guides bring decades of experience and intimate knowledge of East Africa's wildlife and cultures. They transform your safari into an educational and deeply enriching adventure.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Destinations Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Explore Our Destinations</h2>
+            <p class="section-subtitle fade-in">From the iconic Maasai Mara to the pristine beaches of Zanzibar, discover the diverse landscapes and wildlife of East Africa</p>
+            
+            <div class="grid grid-4">
+                <div class="card fade-in">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2023/09/diani.jpg" alt="Kenya Safari" class="card-img" loading="lazy">
+                    <div class="card-content">
+                        <h3 class="card-title">Kenya</h3>
+                        <p class="card-text">Home to the Great Migration, the Big Five, and the iconic Maasai Mara. Experience world-class wildlife viewing in Kenya's renowned national parks.</p>
+                        <a href="destinations/kenya.html" class="btn btn-secondary">Explore Kenya</a>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2023/09/1.jpg" alt="Tanzania Safari" class="card-img" loading="lazy">
+                    <div class="card-content">
+                        <h3 class="card-title">Tanzania</h3>
+                        <p class="card-text">Witness the endless plains of the Serengeti, the majesty of Mount Kilimanjaro, and the wonder of the Ngorongoro Crater.</p>
+                        <a href="destinations/tanzania.html" class="btn btn-secondary">Explore Tanzania</a>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/Hiking-Adventures-scaled.jpeg" alt="Uganda Gorilla Trekking" class="card-img" loading="lazy">
+                    <div class="card-content">
+                        <h3 class="card-title">Uganda</h3>
+                        <p class="card-text">Embark on life-changing gorilla trekking adventures in Bwindi Impenetrable Forest and discover the Pearl of Africa's natural wonders.</p>
+                        <a href="destinations/uganda.html" class="btn btn-secondary">Explore Uganda</a>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/Dhow-cruise-excursion-Hemingways-scaled.jpg" alt="Zanzibar Beach" class="card-img" loading="lazy">
+                    <div class="card-content">
+                        <h3 class="card-title">Zanzibar</h3>
+                        <p class="card-text">Relax on pristine white sand beaches, explore historic Stone Town, and immerse yourself in the rich Swahili culture of this tropical paradise.</p>
+                        <a href="destinations/zanzibar.html" class="btn btn-secondary">Explore Zanzibar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Safari Packages Section -->
+    <section class="section section-sandy">
+        <div class="container">
+            <h2 class="section-title fade-in">Featured Safari Packages</h2>
+            <p class="section-subtitle fade-in">Handpicked adventures that showcase the best of East Africa</p>
+            
+            <div class="grid grid-3">
+                <div class="safari-card fade-in" data-country="kenya" data-duration="3" data-experience="wildlife cultural">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/Wildlife-Safari-Credit-Elewana-Tortilis-Camp-scaled.jpeg" alt="Maasai Mara Safari" class="safari-card-img" loading="lazy">
+                    <div class="safari-card-content">
+                        <h3 class="safari-card-title">Maasai Mara 3 Days 2 Nights</h3>
+                        <div class="safari-card-meta">
+                            <span class="safari-tag duration">3 Days</span>
+                            <span class="safari-tag country">Kenya</span>
+                            <span class="safari-tag">Wildlife</span>
+                        </div>
+                        <p class="card-text">Experience the world-famous Maasai Mara National Reserve, home to the Great Migration and abundant wildlife including the Big Five.</p>
+                        <a href="safaris/maasai-mara-3-days.html" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="safari-card fade-in" data-country="tanzania" data-duration="6" data-experience="wildlife">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/08/Hot-Air-Balloon-Safaris.jpg" alt="Tanzania Safari" class="safari-card-img" loading="lazy">
+                    <div class="safari-card-content">
+                        <h3 class="safari-card-title">6-Days Tarangire, Serengeti & Ngorongoro</h3>
+                        <div class="safari-card-meta">
+                            <span class="safari-tag duration">6 Days</span>
+                            <span class="safari-tag country">Tanzania</span>
+                            <span class="safari-tag">Wildlife</span>
+                        </div>
+                        <p class="card-text">Explore Tanzania's northern circuit including the endless plains of Serengeti and the wildlife-rich Ngorongoro Crater.</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="safari-card fade-in" data-country="uganda" data-duration="8" data-experience="gorilla wildlife">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2024/01/grace-nandi-GQ-i3vYdsEU-unsplash.jpg" alt="Uganda Gorilla Trekking" class="safari-card-img" loading="lazy">
+                    <div class="safari-card-content">
+                        <h3 class="safari-card-title">8 Days Gorilla Trekking Uganda</h3>
+                        <div class="safari-card-meta">
+                            <span class="safari-tag duration">8 Days</span>
+                            <span class="safari-tag country">Uganda</span>
+                            <span class="safari-tag">Gorilla Trekking</span>
+                        </div>
+                        <p class="card-text">An unforgettable journey to encounter mountain gorillas in their natural habitat, combined with chimpanzee tracking and tree-climbing lions.</p>
+                        <a href="#" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-3">
+                <a href="safari-packages.html" class="btn btn-secondary">View All Safari Packages</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">What Our Travelers Say</h2>
+            
+            <div class="grid grid-3">
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <p class="card-text">"An absolutely incredible experience! The guides were knowledgeable, the accommodations were perfect, and seeing the Big Five in their natural habitat was life-changing."</p>
+                        <h4 style="color: var(--earthy-brown); margin-top: 1rem;">Sarah & Michael Johnson</h4>
+                        <small>Kenya Safari, March 2024</small>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <p class="card-text">"Cotis Safaris exceeded all our expectations. The gorilla trekking in Uganda was the highlight of our trip. Professional, caring, and truly authentic."</p>
+                        <h4 style="color: var(--earthy-brown); margin-top: 1rem;">Emma Thompson</h4>
+                        <small>Uganda Gorilla Trek, January 2024</small>
+                    </div>
+                </div>
+                
+                <div class="card fade-in">
+                    <div class="card-content">
+                        <p class="card-text">"From the Serengeti to Zanzibar, every moment was perfectly planned. The attention to detail and personalized service made this our best vacation ever."</p>
+                        <h4 style="color: var(--earthy-brown); margin-top: 1rem;">David & Lisa Chen</h4>
+                        <small>Tanzania & Zanzibar, February 2024</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Request Modal -->
+    <div id="quote-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2>Request Your Safari Quote</h2>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 33.33%;"></div>
+            </div>
+            
+            <form id="quote-form">
+                <!-- Step 1: Trip Details -->
+                <div class="modal-step">
+                    <h3>Step 1: Trip Details</h3>
+                    <div class="form-group">
+                        <label class="form-label">Preferred Start Date</label>
+                        <input type="date" name="start_date" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Duration (Days)</label>
+                        <select name="duration" class="form-input" required>
+                            <option value="">Select Duration</option>
+                            <option value="3">3 Days</option>
+                            <option value="5">5 Days</option>
+                            <option value="7">7 Days</option>
+                            <option value="10">10 Days</option>
+                            <option value="14">14 Days</option>
+                            <option value="custom">Custom</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Number of Adults</label>
+                        <input type="number" name="adults" class="form-input" min="1" max="20" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Number of Children</label>
+                        <input type="number" name="children" class="form-input" min="0" max="10">
+                    </div>
+                    <button type="button" class="btn btn-primary btn-next">Next Step</button>
+                </div>
+                
+                <!-- Step 2: Personal Details -->
+                <div class="modal-step" style="display: none;">
+                    <h3>Step 2: Personal Details</h3>
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" name="name" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" name="email" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" name="phone" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Country</label>
+                        <input type="text" name="country" class="form-input" required>
+                    </div>
+                    <button type="button" class="btn btn-secondary btn-prev">Previous</button>
+                    <button type="button" class="btn btn-primary btn-next">Next Step</button>
+                </div>
+                
+                <!-- Step 3: Preferences -->
+                <div class="modal-step" style="display: none;">
+                    <h3>Step 3: Preferences & Budget</h3>
+                    <div class="form-group">
+                        <label class="form-label">Budget Range (USD)</label>
+                        <select name="budget" class="form-input">
+                            <option value="">Select Budget Range</option>
+                            <option value="1000-2500">$1,000 - $2,500</option>
+                            <option value="2500-5000">$2,500 - $5,000</option>
+                            <option value="5000-10000">$5,000 - $10,000</option>
+                            <option value="10000+">$10,000+</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Special Requests or Comments</label>
+                        <textarea name="comments" class="form-input form-textarea" placeholder="Tell us about any special requirements, dietary restrictions, or specific interests..."></textarea>
+                    </div>
+                    <button type="button" class="btn btn-secondary btn-prev">Previous</button>
+                    <button type="submit" class="btn btn-primary btn-submit">Submit Request</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="about-us.html">About Us</a></li>
+                        <li><a href="about-us.html#team">Meet the Team</a></li>
+                        <li><a href="#" onclick="alert('Coming Soon')">Safari Stories</a></li>
+                        <li><a href="#" onclick="alert('Coming Soon')">Booking Policy</a></li>
+                        <li><a href="#" onclick="alert('Coming Soon')">Privacy Policy</a></li>
+                        <li><a href="#" onclick="alert('Coming Soon')">Terms of Use</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Destinations</h3>
+                    <ul>
+                        <li><a href="destinations/kenya.html">Kenya</a></li>
+                        <li><a href="destinations/tanzania.html">Tanzania</a></li>
+                        <li><a href="destinations/uganda.html">Uganda</a></li>
+                        <li><a href="destinations/zanzibar.html">Zanzibar</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Safari Planning</h3>
+                    <ul>
+                        <li><a href="safari-packages.html">All Safari Packages</a></li>
+                        <li><a href="#" onclick="alert('Coming Soon')">All Experiences</a></li>
+                        <li><a href="safari-packages.html?experience=wildlife">Wildlife Safaris</a></li>
+                        <li><a href="safari-packages.html?experience=gorilla">Gorilla Trekking</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact & Support</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="mailto:info@cotissafaris.com">info@cotissafaris.com</a></li>
+                        <li><a href="tel:+254737459483">+254 737 459 483</a></li>
+                        <li><a href="tel:+254740033100">+254 740 033 100</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cotis Safaris Ltd. All rights reserved. | Built for authentic African safari experiences.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="btn btn-primary" style="position: fixed; bottom: 20px; right: 20px; display: none; z-index: 1000; border-radius: 50%; width: 50px; height: 50px;">↑</button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1289 @@
+﻿Quality Assurance & Iterative Refinement Prompt for Cotis Safaris Website
+Mission Statement
+You have completed the initial build of the Cotis Safaris website. Now, you must conduct a comprehensive, systematic quality assurance review to ensure utmost excellence. This is not a cursory check—this is a professional-grade audit that will examine every link, every piece of content, every image, and every design element across the entire website. The goal is to deliver a flawless, production-ready website that meets the highest standards of professional web development.
+________________
+
+
+Phase 1: Comprehensive Link Integrity Audit
+Objective
+Verify that every single link across the entire website works correctly, leads to the right destination, and creates a seamless navigation experience.
+Task Checklist
+1.1 Global Navigation Links (Header)
+Start from index.html and verify:
+* [ ] Logo links to /index.html (home) from ALL pages
+* [ ] Home link → /index.html - works from all pages
+* [ ] Destinations dropdown:
+   * [ ] "Kenya" → /destinations/kenya.html - verify from all pages
+   * [ ] "Tanzania" → /destinations/tanzania.html - verify from all pages
+   * [ ] "Uganda" → /destinations/uganda.html - verify from all pages
+   * [ ] "Zanzibar" → /destinations/zanzibar.html - verify from all pages
+* [ ] Safari Packages → /safari-packages.html - verify from all pages
+* [ ] Our Experiences → /our-experiences.html - verify from all pages
+* [ ] About Us → /about-us.html - verify from all pages
+* [ ] Safari Stories → /safari-stories.html - verify from all pages
+* [ ] Contact → /contact.html - verify from all pages
+* [ ] Request Quote Button → Opens modal correctly from ALL pages (test modal functionality on each page)
+Action: Open each page in order (index.html, about-us.html, safari-packages.html, etc.) and click every navigation link. Document any broken links or incorrect paths.
+1.2 Footer Links (Present on ALL Pages)
+The footer must be identical across every page. Verify on ALL pages:
+Company Column:
+* [ ] "About Us" → /about-us.html
+* [ ] "Meet the Team" → /about-us.html#team (must scroll to team section)
+* [ ] "Safari Stories" → /safari-stories.html
+Destinations Column:
+* [ ] "Kenya" → /destinations/kenya.html
+* [ ] "Tanzania" → /destinations/tanzania.html
+* [ ] "Uganda" → /destinations/uganda.html
+* [ ] "Zanzibar" → /destinations/zanzibar.html
+Safari Planning Column:
+* [ ] "All Safari Packages" → /safari-packages.html
+* [ ] "All Destinations" → /destinations/kenya.html (or create destinations hub if needed)
+* [ ] "All Experiences" → /our-experiences.html
+Support & Legal Column:
+* [ ] "Contact Us" → /contact.html
+* [ ] "Booking & Cancellation Policy" → /policies.html
+* [ ] "Privacy Policy" → /policies.html#privacy (must scroll to privacy section)
+* [ ] "Terms of Use" → /policies.html#terms (must scroll to terms section)
+Contact & Social:
+* [ ] Email link: mailto:info@cotissafaris.com - opens email client
+* [ ] Phone links: tel:+254737459483 and tel:+254740033100 - open phone dialer
+* [ ] Social media icons link to correct platforms (Facebook, Instagram, Twitter, etc.)
+Critical Check: Open these pages one by one and verify footer appears identically and all links work:
+* index.html
+* about-us.html
+* safari-packages.html
+* our-experiences.html
+* contact.html
+* policies.html
+* safari-stories.html
+* destinations/kenya.html
+* destinations/tanzania.html
+* destinations/uganda.html
+* destinations/zanzibar.html
+* Every safari detail page (maasai-mara-3-days.html, etc.)
+1.3 Homepage (index.html) Internal Links
+* [ ] Hero CTA button "Start Your Adventure" → /safari-packages.html
+* [ ] All 4 destination cards link correctly:
+   * [ ] Kenya card → /destinations/kenya.html
+   * [ ] Tanzania card → /destinations/tanzania.html
+   * [ ] Uganda card → /destinations/uganda.html
+   * [ ] Zanzibar card → /destinations/zanzibar.html
+* [ ] Featured safari package cards (in slider) link to correct detail pages:
+   * [ ] Example: "Maasai Mara 3 Days" → /safaris/maasai-mara-3-days.html
+   * [ ] Verify ALL slider items link correctly
+* [ ] Any "Explore All Safaris" button → /safari-packages.html
+* [ ] Any "View All Experiences" button → /our-experiences.html
+1.4 Safari Packages Page (safari-packages.html)
+* [ ] Every safari card's "View Details" button links to correct safari detail page
+* [ ] Verify ALL 18+ package cards have working links
+* [ ] Test filtered views - links should still work after filtering
+* [ ] Any breadcrumb links work correctly
+Action: Create a spreadsheet listing all packages with their titles and link destinations. Click each one and verify it leads to the correct detail page.
+1.5 Safari Detail Pages (Individual Safari Pages)
+For EACH safari detail page (test on at least 5 different safaris):
+* [ ] Breadcrumb navigation works: Home > Safari Packages > [Current Safari]
+* [ ] "Back to All Safaris" link → /safari-packages.html
+* [ ] "Request Quote" button in sticky sidebar opens modal
+* [ ] Related/Similar safari cards (if present) link to correct pages
+* [ ] Any destination tags/badges link to destination pages
+* [ ] Any experience tags link to filtered safari packages or experience hub
+1.6 Our Experiences Page (our-experiences.html)
+* [ ] Every experience card links to filtered safari packages view
+   * [ ] Example: "Hot Air Balloon Safaris" → /safari-packages.html?experience=hot-air-balloon
+   * [ ] OR links to relevant safaris within the page
+* [ ] Test ALL 13+ experience cards
+* [ ] Verify filtered links actually filter the packages correctly
+1.7 Destination Pages
+For EACH destination page (Kenya, Tanzania, Uganda, Zanzibar):
+* [ ] Breadcrumb navigation works
+* [ ] Safari package cards for that destination link to correct detail pages
+* [ ] "View All [Destination] Safaris" → /safari-packages.html?destination=[country]
+* [ ] Attraction/highlight cards (if clickable) lead somewhere meaningful
+* [ ] Cross-links to other destinations work
+1.8 About Us Page (about-us.html)
+* [ ] Anchor link from footer "Meet the Team" correctly scrolls to #team section
+* [ ] Any service cards link to relevant pages (e.g., "Private Safaris" → /safari-packages.html)
+* [ ] Team member profiles don't have broken links (if they link anywhere)
+1.9 Contact Page (contact.html)
+* [ ] Email link opens email client with pre-filled address
+* [ ] Phone links open phone dialer
+* [ ] Form submission button (test that it's connected, even if backend isn't implemented)
+* [ ] Any office location map is embedded correctly (if applicable)
+1.10 Policies Page (policies.html)
+* [ ] Table of contents anchor links work:
+   * [ ] Jump to Booking Policy
+   * [ ] Jump to Privacy Policy (#privacy)
+   * [ ] Jump to Terms of Use (#terms)
+* [ ] "Back to top" links work (if present)
+1.11 Safari Stories/Blog (safari-stories.html)
+* [ ] Every blog post card's "Read More" link leads to correct post (even if placeholder)
+* [ ] Category links filter correctly (if implemented)
+* [ ] Author links work (if implemented)
+* [ ] Pagination works (if multiple pages)
+Link Audit Summary Action
+Create a document with three columns:
+1. Page (which page you're testing)
+2. Link/Button (what you clicked)
+3. Status (✅ Works correctly | ❌ Broken/incorrect | ⚠️ Needs adjustment)
+Fix ALL broken or incorrect links before proceeding to Phase 2.
+________________
+
+
+Phase 2: Content Accuracy & Completeness Verification
+Objective
+Ensure every piece of content on the website is accurately extracted from the original Cotis Safaris website, properly formatted, and contextually appropriate.
+Task Checklist
+2.1 Homepage Content Verification
+Compare with original site (https://cotissafaris.com/):
+* [ ] Hero Headline: Should be compelling and match brand voice (check original taglines)
+* [ ] Hero Subheadline: Should communicate value proposition clearly
+* [ ] Why Choose Us Section: Verify all 4 value propositions match original content:
+   * [ ] "Personalized Service" - text matches or improves upon original
+   * [ ] "Expertly Curated Experiences" - text matches
+   * [ ] "Luxury and Comfort" - text matches
+   * [ ] "Experienced Local Guides" - text matches
+* [ ] Featured Destinations: Verify descriptions for Kenya, Tanzania, Uganda, Zanzibar are from original site
+* [ ] Featured Safari Packages: Verify package titles and descriptions match original
+* [ ] Testimonials: If using original testimonials, verify they're accurate quotes
+Action: Open https://cotissafaris.com/about-us/ and compare the value propositions word-for-word. Copy any discrepancies.
+2.2 About Us Page Content Verification
+Compare with https://cotissafaris.com/about-us/:
+* [ ] Welcome Message: Full "Welcome to Cotis Safaris!" text is present and accurate
+* [ ] Company Description: "Premier tours and travel agency..." paragraph is complete
+* [ ] Commitment Statement: "Our commitment is to deliver personalized travel..." is present
+* [ ] All 6 Services are listed with correct descriptions:
+   * [ ] Holiday Planning
+   * [ ] Hotel Reservations
+   * [ ] Flight Bookings
+   * [ ] Private & Group Safaris
+   * [ ] Day Tours & Excursions
+   * [ ] Team Building & Conferences
+* [ ] Meet the Team Section: Verify EACH team member:
+   * [ ] Davis Kotiano - title: "Co-Founder" - correct photo, bio present
+   * [ ] Eddy Canter - title: "CO-Founder" - correct photo, bio present
+   * [ ] Bradley Junior - title: "Videographer | Graphic Designer" - correct photo
+   * [ ] Godwin - title: "Tour Guide" - correct photo
+   * [ ] Mike - title: "Tour Guide" - correct photo
+   * [ ] Zachary - title: "Tour Guide" - correct photo
+   * [ ] Joshua - title: "Tour Guide" - correct photo
+Action: Go through original About Us page section by section and cross-reference with your built page. Mark any missing or inaccurate content.
+2.3 Safari Packages Content Verification
+Compare with https://cotissafaris.com/tours-safaris/:
+* [ ] Complete Package List: Verify ALL 18+ packages are present:
+   * [ ] Maasai Mara 3 Days 2 Nights
+   * [ ] 6-Days Tarangire, Serengeti, and Ngorongoro Safari Adventure
+   * [ ] 8 Days Gorilla Trekking, Chimpanzee Tracking and Tree Climbing Lions of Uganda
+   * [ ] [List continues - verify EVERY package from original site is included]
+* [ ] Package Titles: Must match original exactly (check spelling, capitalization)
+* [ ] Durations: Must be accurate
+* [ ] Countries/Destinations: Must be correctly tagged
+* [ ] Brief Descriptions: Should match or be improved from original
+Action: Create a checklist of all packages from original site. Check off each one as you find it on your new site. If any are missing, add them immediately.
+2.4 Individual Safari Detail Pages Content Verification
+For EACH major safari (test at least 5 different packages):
+Compare with original pages:
+* [ ] Full Itinerary: Day-by-day description matches original exactly
+   * Example: https://cotissafaris.com/maasai-mara-3-days-2-nights/
+   * Example: https://cotissafaris.com/6-days-tarangire-serengeti-and-ngorongoro-safari-adventure/
+* [ ] Inclusions List: Complete and matches original
+* [ ] Exclusions List: Complete and matches original
+* [ ] Pricing Information: If present on original, must be included
+* [ ] Overview/Description: Matches original compelling copy
+* [ ] Key Details (group size, difficulty, etc.): Accurate
+Action: Open 5 random safari detail pages on original site. Open corresponding pages on your new site. Compare side-by-side. Fix any discrepancies.
+2.5 Our Experiences Content Verification
+Compare with https://cotissafaris.com/our-experiences/:
+Verify ALL 13+ experiences are present with full descriptions:
+* [ ] Hot Air Balloon Safaris - full description matches
+* [ ] Cultural Heritage Tours - full description matches
+* [ ] Wildlife Safaris - full description matches
+* [ ] Walking Safaris - full description matches
+* [ ] Bike Riding Tours - full description matches
+* [ ] Dhow Cruise Excursions - full description matches
+* [ ] Family Safaris - full description matches
+* [ ] Bird Watching Expeditions - full description matches
+* [ ] Photographic Safaris - full description matches
+* [ ] Self-Drive Adventures - full description matches
+* [ ] School Trip Programs - full description matches
+* [ ] Corporate Events & Team Building - full description matches
+* [ ] Hiking & Mountain Trekking - full description matches
+Action: The original "Our Experiences" page has excellent, detailed content. Ensure EVERY word is captured on your new site.
+2.6 Destination Pages Content Verification
+For EACH destination (Kenya, Tanzania, Uganda, Zanzibar):
+Compare with original destination pages:
+* [ ] Main Description: Full introductory paragraph is present and accurate
+* [ ] Highlights/Attractions: All mentioned parks and attractions are included
+   * Kenya example: Maasai Mara, Amboseli, Samburu, Lake Naivasha, Diani Beach
+   * Tanzania example: Serengeti, Kilimanjaro, Tarangire, Ngorongoro
+* [ ] Practical Information: Best time to visit, getting there info (if on original)
+* [ ] Related Safaris: Shows correct safaris for that destination
+Action: Compare original destination pages side-by-side with your new pages. Ensure richness and detail are preserved.
+2.7 Policies Page Content Verification
+Compare with https://cotissafaris.com/company-policies/:
+* [ ] Booking and Cancellation Policy: Entire policy text is present, properly formatted
+* [ ] Privacy Policy: Complete privacy policy text is included
+* [ ] Terms of Use: Complete terms text is included
+* [ ] Formatting: Text is readable, paragraphs are properly spaced, lists are formatted correctly
+Action: Copy policy text from original site into a document. Compare paragraph by paragraph with your new policies page. Ensure nothing is missing.
+2.8 Contact Information Accuracy
+Verify across ALL pages where contact info appears:
+* [ ] Email: info@cotissafaris.com - spelled correctly everywhere
+* [ ] Phone 1: +254737459483 - formatted consistently everywhere
+* [ ] Phone 2: +254740033100 - formatted consistently everywhere
+* [ ] Social Media Links: Correct URLs (if available from original site)
+* [ ] Office Address: If address was found on original site, it's present and accurate
+Action: Search for "cotissafaris.com" in your code. Verify all instances of contact information are correct and consistently formatted.
+2.9 Safari Stories/Blog Content
+Compare with https://cotissafaris.com/safari-stories/:
+* [ ] All blog post titles match original
+* [ ] Excerpts/summaries are accurate
+* [ ] Author names and dates are preserved (if available)
+* [ ] Featured images are correct (or appropriate placeholders)
+Content Accuracy Summary Action
+For each section above, rate content accuracy:
+* ✅ Perfect: Content matches original exactly or is improved
+* ⚠️ Minor Issues: 90%+ accurate, small edits needed
+* ❌ Major Issues: Significant content missing or incorrect
+Fix all ⚠️ and ❌ issues before proceeding.
+________________
+
+
+Phase 3: Image Audit & Optimization
+Objective
+Ensure every image is appropriate, high-quality, loads correctly, and enhances rather than interferes with content.
+Task Checklist
+3.1 Logo Verification
+* [ ] Logo appears in header on ALL pages
+* [ ] Logo is sharp and clear (not pixelated)
+* [ ] Logo has transparent background (if original does)
+* [ ] Logo URL: https://cotissafaris.com/wp-content/uploads/2023/09/Logo-1-Transparent.png is used
+* [ ] Logo is appropriately sized (not too large/small)
+* [ ] Logo has alt text: "Cotis Safaris Logo"
+3.2 Team Photos Verification (About Us Page)
+Verify ONLY valid photos are used (NO data:image/svg+xml placeholders):
+* [ ] Davis Kotiano: https://cotissafaris.com/wp-content/uploads/2024/08/WhatsApp-Image-2024-08-28-at-09.18.08-e1724996915231.jpeg
+* [ ] Eddy Canter: https://cotissafaris.com/wp-content/uploads/2023/09/Eddy-956x1024-1-e1724996981147.jpg
+* [ ] Bradley Junior: Valid .jpeg URL (check against original)
+* [ ] Godwin: https://cotissafaris.com/wp-content/uploads/2024/08/WhatsApp-Image-2024-08-29-at-11.54.04.jpeg
+* [ ] Mike: Valid .jpeg URL
+* [ ] Zachary: Valid .jpeg URL
+* [ ] Joshua: Valid .jpeg URL
+Action: Click on each team member photo. Verify it loads a real photo, not a placeholder. If any are broken, replace with appropriate placeholders or remove until real photos are available.
+3.3 Destination Images Verification
+For each destination page and homepage destination cards:
+Kenya:
+* [ ] Diani Beach: https://cotissafaris.com/wp-content/uploads/2023/09/diani.jpg
+* [ ] Samburu Giraffes: Valid image from original site
+* [ ] Lake Naivasha Hippos: Valid image from original site
+* [ ] Amboseli: If original was broken SVG, verify appropriate Unsplash placeholder is used
+* [ ] Maasai Mara: Verify stunning image is present
+Tanzania:
+* [ ] Mt. Kilimanjaro: Valid image from original site
+* [ ] Tarangire: Valid image from original site
+* [ ] Serengeti: Valid image from original site
+* [ ] Ngorongoro: Verify high-quality image
+Uganda:
+* [ ] Gorilla image: Verify high-quality, relevant image
+Zanzibar:
+* [ ] Beach image: Valid image from original site
+* [ ] Cultural/spice tour images: Verify relevance
+Action: Open each destination page. Verify images load, are contextually appropriate, and are high-quality. Document any low-quality or irrelevant images.
+3.4 Experience Images Verification (Our Experiences Page)
+Verify images for ALL 13+ experiences match original or are appropriately contextual:
+* [ ] Hot Air Balloon: https://cotissafaris.com/wp-content/uploads/.../Hot-Air-Balloon-Safaris.jpg
+* [ ] Cultural Tours: Valid image from original
+* [ ] Wildlife Safari: Valid image from original
+* [ ] Walking Safari: Valid image from original
+* [ ] Bird Watching: Valid image from original
+* [ ] Dhow Cruise: Valid image from original
+* [ ] Romantic Safari: Valid image from original
+* [ ] Hiking: Valid image from original
+* [ ] Photographic Safari: Valid image from original
+* [ ] [Continue for all experiences]
+Action: Compare experience page images with original. Ensure they match or are improved.
+3.5 Safari Package Images Verification
+For safari packages hub and detail pages:
+* [ ] Verify NO data:image/svg+xml placeholders are present
+* [ ] For broken images on original site, verify contextually appropriate Unsplash images are used
+* [ ] Examples:
+   * [ ] Maasai Mara safari: Wildlife/lion/maasai image
+   * [ ] Serengeti safari: Elephant/migration image
+   * [ ] Gorilla trekking: Gorilla/jungle image
+   * [ ] Zanzibar: Beach/dhow image
+* [ ] All safari card images are same aspect ratio and size
+* [ ] Images are sharp, not pixelated
+Action: Open safari-packages.html. Scroll through ALL package cards. Verify every image is appropriate, high-quality, and contextually relevant to that specific safari.
+3.6 Image Technical Verification
+For ALL images across the entire site:
+* [ ] Alt Text: Every image has descriptive, SEO-friendly alt text
+* [ ] Lazy Loading: All images except hero have loading="lazy" attribute
+* [ ] Appropriate Dimensions:
+   * Hero images: ~1920x1080 or similar
+   * Card images: ~800x600 or similar
+   * Thumbnails: ~400x300 or similar
+   * Icons: Small, optimized
+* [ ] File Format: Using appropriate formats (JPEG for photos, PNG for logos/graphics)
+* [ ] Loading Speed: Images load quickly (test on slower connection if possible)
+* [ ] Responsive Images: Images look good on mobile, tablet, desktop
+* [ ] No Distortion: Images maintain aspect ratio, no stretching/squashing
+3.7 Image Placement & Content Interference Check
+Go through every page and verify:
+* [ ] Images don't cover or obscure text
+* [ ] Images have appropriate spacing from surrounding content
+* [ ] Text is readable when overlaid on images (sufficient contrast/overlays)
+* [ ] Images enhance understanding of content (not just decorative)
+* [ ] Image galleries/carousels don't break layout on any screen size
+* [ ] Hero image text overlays are readable on all devices
+* [ ] Images align properly in grid layouts (no misalignment)
+Action: View each page on:
+* Desktop (1920x1080)
+* Laptop (1366x768)
+* Tablet (768x1024)
+* Mobile (375x667)
+Document any layout issues where images interfere with content.
+3.8 Background Images & Hero Sections
+* [ ] Homepage hero video/cinemagraph loads properly (or fallback image)
+* [ ] Hero text is readable against background (overlay/shadow present if needed)
+* [ ] Background images in other sections don't reduce text readability
+* [ ] Parallax effects (if any) work smoothly without janking
+* [ ] Background images are appropriately sized (not massive files)
+Image Audit Summary Action
+Create a spreadsheet:
+Page
+	Image Element
+	Status
+	Issue
+	Fix Applied
+	about-us.html
+	Davis photo
+	✅
+	None
+	N/A
+	safari-packages.html
+	Maasai Mara card
+	❌
+	Broken link
+	Replaced with Unsplash
+	Fix ALL image issues before proceeding.
+________________
+
+
+Phase 4: Design Excellence & Professional Standards Audit
+Objective
+Ensure the website meets the highest standards of professional web design, with consistent styling, proper spacing, and a premium aesthetic throughout.
+Task Checklist
+4.1 Design Consistency Across Pages
+* [ ] Color Palette: Verify brand colors are used consistently:
+   * [ ] Earthy Brown (#803506) for headings, footers, primary brand elements
+   * [ ] White (#FFFFFF) for main backgrounds
+   * [ ] Sandy Beige (#F7F5F2) for secondary section backgrounds
+   * [ ] Savannah Gold (#D4A017) for all CTA buttons
+   * [ ] Acacia Green (#556B2F) for accents/tags
+   * [ ] Volcanic Rock (#333333) for body text
+* [ ] No random colors introduced outside the defined palette
+* [ ] Color usage is purposeful and enhances hierarchy
+4.2 Typography Consistency
+* [ ] Headings: All H1, H2, H3 use 'Libre Baskerville', serif
+* [ ] Body Text: All paragraphs, lists, links use 'Roboto', sans-serif
+* [ ] Font Weights: Consistent across similar elements
+* [ ] Font Sizes: Follow logical hierarchy (H1 > H2 > H3 > body)
+* [ ] Line Height: Comfortable reading (1.5-1.7 for body text)
+* [ ] Letter Spacing: Appropriate for each font
+* [ ] No random font changes or inconsistent sizing
+Action: Use browser dev tools to inspect 10 random headings and 10 random paragraphs across different pages. Verify font-family matches specifications.
+4.3 Button & CTA Consistency
+Check ALL buttons and CTAs across every page:
+* [ ] Primary Buttons (.btn-primary):
+   * [ ] Background: Savannah Gold (#D4A017)
+   * [ ] Text: White, uppercase, bold
+   * [ ] Border radius: 5px
+   * [ ] Hover: Shifts to Earthy Brown (#803506)
+   * [ ] Hover: Smooth transition (0.3s ease)
+   * [ ] Hover: Subtle lift effect (translateY)
+   * [ ] Shadow present
+* [ ] Button Sizing: Consistent padding across all buttons
+* [ ] Button Text: Clear, action-oriented (e.g., "Request Quote," not "Click Here")
+* [ ] Touch Targets: Minimum 44x44px for mobile usability
+* [ ] Button Placement: Logically positioned, not random
+Action: Create a screenshot collection of every button on the site. Visually compare to ensure consistency.
+4.4 Card Component Consistency
+Verify all card elements (safari cards, destination cards, experience cards, team cards):
+* [ ] Consistent Shadow: 0 4px 25px rgba(0,0,0,0.08)
+* [ ] Consistent Border Radius: 8px
+* [ ] Hover Effect: Shadow increases, card lifts slightly
+* [ ] Image Treatment: All cards handle images the same way
+* [ ] Text Padding: Consistent internal spacing
+* [ ] Card Heights: Equal heights in same row (use flexbox/grid)
+* [ ] Responsive Behavior: Cards stack properly on mobile
+4.5 Spacing & White Space
+* [ ] Section Padding: Consistent vertical padding (e.g., 80px top/bottom on desktop)
+* [ ] Container Max-Width: Consistent (e.g., 1200px or 1400px)
+* [ ] Heading Margins: Consistent spacing before/after headings
+* [ ] Paragraph Spacing: Comfortable spacing between paragraphs
+* [ ] Grid Gaps: Consistent gaps in all grid layouts
+* [ ] Content Not Cramped: Generous white space, not crowded
+* [ ] Content Not Lost: Not TOO much white space, content is accessible
+Action: Take full-page screenshots of 5 different pages. Use ruler tool to measure spacing. Verify consistency.
+4.6 Footer Consistency & Completeness
+The footer MUST be identical on EVERY page:
+* [ ] Present on ALL pages: index, about-us, safari-packages, all safari details, our-experiences, all destinations, contact, policies, safari-stories
+* [ ] Four Columns: Company, Destinations, Safari Planning, Support & Legal
+* [ ] Contact Info: Email, phones consistently formatted
+* [ ] Social Media Icons: All present and styled consistently
+* [ ] Link Colors: Consistent and readable against footer background
+* [ ] Footer Background: Same color on all pages
+* [ ] Padding & Spacing: Identical across all pages
+* [ ] Copyright Notice: Present (e.g., "© 2025 Cotis Safaris Ltd. All rights reserved.")
+* [ ] Footer Links: All 15+ links work on every page
+Action: Open 10 random pages. Scroll to bottom. Compare footers side-by-side. They should be pixel-perfect identical.
+4.7 Header/Navigation Consistency
+* [ ] Header Present on ALL pages
+* [ ] Logo Position: Same on all pages
+* [ ] Navigation Items: Same order on all pages
+* [ ] Active State: Current page is highlighted in navigation
+* [ ] Sticky Behavior: Header sticks to top on scroll (if specified)
+* [ ] Mobile Menu: Works consistently on all pages
+* [ ] Dropdown Behavior: Consistent hover/click behavior
+* [ ] Request Quote Button: Same styling, always visible
+4.8 Visual Hierarchy
+On each major page, verify:
+* [ ] Clear Entry Point: Eye is drawn to most important element first
+* [ ] Logical Flow: Content flows naturally from top to bottom
+* [ ] Hierarchy Through Size: Larger elements = more important
+* [ ] Hierarchy Through Color: Brand colors guide attention
+* [ ] Hierarchy Through Spacing: Important elements have breathing room
+* [ ] No Competing Focal Points: Not too many elements shouting for attention
+4.9 Premium Safari Aesthetic
+Verify the site evokes the intended "Authentic, Premium Adventure" brand:
+* [ ] Color Palette Feels Natural: Earthy tones evoke African landscape
+* [ ] Typography Feels Premium: Libre Baskerville adds elegance
+* [ ] Images Are Inspiring: High-quality, aspirational photos
+* [ ] Animations Are Subtle: Not gimmicky or excessive
+* [ ] Overall Feel: Professional, trustworthy, exciting
+* [ ] Not Generic: Doesn't look like a template site
+Action: Show the site to someone unfamiliar with the project. Ask: "What kind of company is this? How would you describe it?" Their answer should include words like "professional," "premium," "safari," "travel," "trustworthy."
+4.10 Responsive Design Excellence
+Test on multiple screen sizes:
+Desktop (1920x1080):
+* [ ] Layout uses full screen width appropriately
+* [ ] Images are sharp and properly sized
+* [ ] No horizontal scrolling
+* [ ] Multi-column layouts display correctly
+* [ ] Navigation is fully visible
+Laptop (1366x768):
+* [ ] Layout adjusts gracefully
+* [ ] Content remains readable
+* [ ] Images scale appropriately
+Tablet (768x1024, both portrait and landscape):
+* [ ] Navigation collapses to mobile menu
+* [ ] Two-column layouts may become single column
+* [ ] Images resize without distortion
+* [ ] Touch targets are appropriately sized
+* [ ] Filters/dropdowns work with touch
+Mobile (375x667 - iPhone SE size):
+* [ ] All content is accessible
+* [ ] Text is readable without zooming
+* [ ] Buttons are thumb-friendly
+* [ ] Forms are easy to fill out
+* [ ] Images load and display correctly
+* [ ] No content is cut off
+* [ ] Horizontal scrolling is not required
+Action: Use browser dev tools responsive mode. Test EVERY page at each breakpoint above. Document any layout breaks.
+4.11 Professional Web Standards
+* [ ] Loading Speed: Pages load in under 3 seconds
+* [ ] Smooth Animations: No janky or laggy transitions
+* [ ] Form Validation: Helpful, inline error messages
+* [ ] 404 Handling: Graceful error pages (if applicable)
+* [ ] Browser Console: No JavaScript errors
+* [ ] Browser Warnings: No CSS or HTML warnings
+* [ ] Accessibility: Proper heading structure, alt text, ARIA labels
+* [ ] SEO Basics: Meta descriptions, title tags, semantic HTML
+* [ ] Security: Forms use proper input types, validation
+4.12 Cross-Browser Compatibility
+Test on:
+* [ ] Chrome (latest version)
+* [ ] Firefox (latest version)
+* [ ] Safari (latest version)
+* [ ] Edge (latest version)
+Verify:
+* [ ] Layout appears consistent across browsers
+* [ ] Fonts load correctly
+* [ ] Animations work smoothly
+* [ ] JavaScript functionality works
+* [ ] No browser-specific bugs
+________________
+
+
+Phase 5: Interactive Features Quality Check
+Objective
+Ensure all JavaScript-powered features work flawlessly and enhance the user experience.
+Task Checklist
+5.1 Safari Package Filtering System
+On /safari-packages.html:
+* [ ] Filter by Destination:
+   * [ ] "All" shows all packages
+* [ ] "Kenya" shows only Kenya packages
+   * [ ] "Tanzania" shows only Tanzania packages
+   * [ ] "Uganda" shows only Uganda packages
+   * [ ] "Zanzibar" shows only Zanzibar packages
+* [ ] Filter by Duration:
+   * [ ] "All" shows all packages
+   * [ ] "1-3 Days" shows only packages 1-3 days long
+   * [ ] "4-6 Days" shows only packages 4-6 days long
+   * [ ] "7-9 Days" shows only packages 7-9 days long
+   * [ ] "10+ Days" shows only packages 10+ days long
+* [ ] Filter by Experience:
+   * [ ] "All" shows all packages
+   * [ ] "Wildlife" shows wildlife safari packages
+   * [ ] "Gorilla Trekking" shows gorilla packages
+   * [ ] "Cultural" shows cultural tour packages
+   * [ ] "Beach" shows beach/Zanzibar packages
+   * [ ] [Test all experience types]
+* [ ] Combined Filters Work:
+   * [ ] Select "Kenya" + "3 Days" + "Wildlife" → Shows only packages matching ALL criteria
+   * [ ] Test 5 different filter combinations
+* [ ] Filter Animations: Smooth fade-in/fade-out when filtering
+* [ ] No Results State: When no packages match filters, helpful message appears
+* [ ] Reset Filters: Way to easily reset all filters (button or "All" option)
+* [ ] URL Parameters: If implemented, filters work via URL (e.g., ?destination=kenya)
+* [ ] Mobile Friendly: Filters work on touch devices
+Action: Systematically test every possible filter combination. Create a test matrix:
+Destination
+	Duration
+	Experience
+	Expected Result
+	Actual Result
+	Pass/Fail
+	Kenya
+	All
+	Wildlife
+	Show Kenya wildlife safaris
+	[Test]
+	✅/❌
+	Tanzania
+	7-9 Days
+	All
+	Show Tanzania 7-9 day safaris
+	[Test]
+	✅/❌
+	5.2 Interactive Itinerary Map (Leaflet.js)
+On each safari detail page with a map:
+* [ ] Map Loads: Leaflet map initializes without errors
+* [ ] Map Tiles Load: OpenStreetMap or chosen tiles display correctly
+* [ ] Markers Appear: Each location in itinerary has a marker
+* [ ] Markers Are Accurate: Markers are in correct geographic locations
+   * [ ] Test with known locations (e.g., Serengeti, Ngorongoro)
+* [ ] Polyline Connects Markers: Visual route line connects locations in order
+* [ ] Popups Work: Clicking markers shows location info
+* [ ] Zoom Controls: Can zoom in/out smoothly
+* [ ] Pan Controls: Can drag map to explore
+* [ ] Responsive: Map works on mobile devices
+* [ ] No Overlap: Map doesn't cover important content
+* [ ] Tab Switching: If in tabbed interface, map renders correctly when tab is clicked
+Test on these specific safaris:
+* [ ] "6-Days Tarangire, Serengeti, and Ngorongoro" → Map shows route: Kilimanjaro → Tarangire → Serengeti → Ngorongoro → Kilimanjaro
+* [ ] "Maasai Mara 3 Days" → Map shows Nairobi to Maasai Mara route
+* [ ] "Uganda Gorilla Trekking" → Map shows Uganda locations
+Action: Open each safari detail page. Navigate to the map tab. Verify route accuracy by comparing with actual geography. Take screenshots of each map.
+5.3 Multi-Step Quote Request Modal
+Test modal from EVERY page (it should work consistently):
+Modal Opening:
+* [ ] "Request Quote" button in header opens modal
+* [ ] "Request Quote" button on safari detail pages opens modal
+* [ ] Modal opens smoothly with animation
+* [ ] Modal centers properly on all screen sizes
+* [ ] Background darkens/blurs when modal is open
+Step 1 - Trip Details:
+* [ ] All fields are present: Start Date, Duration, Adults, Children
+* [ ] Date picker works correctly
+* [ ] Number inputs validate (no negative numbers)
+* [ ] "Next" button advances to Step 2
+* [ ] Cannot advance without required fields filled
+* [ ] Validation errors are clear and helpful
+Step 2 - Personal Details:
+* [ ] All fields present: Name, Email, Phone, Country
+* [ ] Email validation works (must be valid email format)
+* [ ] Phone number accepts international formats
+* [ ] "Back" button returns to Step 1 (preserving data)
+* [ ] "Next" button advances to Step 3
+* [ ] Form remembers Step 1 data when returning
+Step 3 - Preferences:
+* [ ] All fields present: Budget, Special Requests/Comments
+* [ ] Budget dropdown or input works
+* [ ] Text area for special requests has sufficient space
+* [ ] "Back" button returns to Step 2 (preserving data)
+* [ ] "Submit" button triggers submission
+* [ ] Loading indicator appears on submit (if implemented)
+Progress Indicator:
+* [ ] Progress bar shows "Step 1 of 3", "Step 2 of 3", "Step 3 of 3"
+* [ ] Progress bar fills/updates as user advances
+* [ ] Visual feedback is clear
+Modal Closing:
+* [ ] X button closes modal
+* [ ] Clicking outside modal closes it
+* [ ] Escape key closes modal
+* [ ] Modal closing resets form (or preserves data if reopened)
+* [ ] Smooth closing animation
+Mobile Functionality:
+* [ ] Modal is fully responsive on mobile
+* [ ] Form fields are easy to fill on small screens
+* [ ] Modal doesn't cause page scroll issues
+* [ ] Keyboard doesn't cover important fields
+Action: Open modal from 5 different pages. Complete full 3-step process on each. Verify consistency. Test validation by intentionally entering invalid data.
+5.4 Image Carousels/Sliders
+Test all carousels on the site:
+Homepage Testimonials Slider:
+* [ ] Slides advance automatically (if auto-play enabled)
+* [ ] Can manually advance with arrow buttons
+* [ ] Can manually advance with dot navigation
+* [ ] Smooth transitions between slides
+* [ ] All testimonial content is readable
+* [ ] Works on touch devices (swipe to advance)
+* [ ] Pauses on hover (desktop)
+* [ ] Responsive on all screen sizes
+Homepage Featured Safaris Slider:
+* [ ] All package cards display correctly
+* [ ] Navigation arrows work
+* [ ] Dot indicators show current slide
+* [ ] Cards link to correct detail pages
+* [ ] Images load properly
+* [ ] Responsive behavior is appropriate
+Safari Detail Page Gallery (if implemented):
+* [ ] All photos are high quality
+* [ ] Lightbox opens on click (if implemented)
+* [ ] Can navigate through all photos
+* [ ] Thumbnails correspond to main images
+* [ ] Works on mobile
+Our Experiences Gallery (if implemented):
+* [ ] Gallery displays all experience images
+* [ ] Swipeable on touch devices
+* [ ] Smooth animations
+* [ ] No broken images
+Action: Test each slider manually. Verify auto-play, manual navigation, touch gestures, and responsive behavior.
+5.5 Smooth Scroll & Navigation Enhancements
+* [ ] Anchor Links: Smooth scroll to sections (e.g., "Meet the Team" footer link)
+* [ ] Back to Top Button:
+   * [ ] Appears after scrolling down
+   * [ ] Smoothly scrolls to top
+   * [ ] Well-positioned (not covering content)
+* [ ] Sticky Header:
+   * [ ] Header sticks to top when scrolling
+   * [ ] Transition is smooth
+   * [ ] Doesn't jump or flicker
+   * [ ] Works on all pages
+* [ ] Active Navigation State: Current page is highlighted in nav menu
+5.6 Mobile Menu Functionality
+Test on mobile/tablet screen sizes:
+* [ ] Hamburger Icon: Visible and clickable
+* [ ] Menu Opens: Smooth slide/fade animation
+* [ ] Menu Content: All navigation links are present
+* [ ] Dropdown Submenus: Work correctly on touch
+* [ ] Menu Closes: X button or clicking outside closes menu
+* [ ] No Scroll Issues: Page doesn't scroll when menu is open
+* [ ] Request Quote Button: Accessible in mobile menu
+5.7 Form Validation & User Feedback
+Test all forms (contact form, quote request):
+* [ ] Required Field Validation: Red borders or messages for empty required fields
+* [ ] Email Validation: Rejects invalid email formats
+* [ ] Phone Validation: Accepts international formats
+* [ ] Real-time Validation: Feedback appears as user types (if implemented)
+* [ ] Success Message: Clear confirmation after submission
+* [ ] Error Handling: If submission fails, user-friendly error message
+* [ ] Loading State: Button shows loading during submission
+5.8 Lazy Loading
+* [ ] Images below the fold don't load immediately
+* [ ] Images appear smoothly as user scrolls
+* [ ] No layout shift when images load
+* [ ] Loading placeholder or spinner appears (optional)
+5.9 JavaScript Error Check
+* [ ] Open Browser Console on every page
+* [ ] Verify NO red error messages appear
+* [ ] Verify NO warnings about deprecated functions
+* [ ] Test all interactive features while console is open
+* [ ] If errors exist, document and fix them
+Action: Create an error log. Document any JavaScript errors with:
+* Page where error occurred
+* Error message
+* Steps to reproduce
+* Fix applied
+________________
+
+
+Phase 6: Content Readability & User Experience Polish
+Objective
+Ensure all content is easily readable, scannable, and provides an excellent user experience.
+Task Checklist
+6.1 Text Readability
+* [ ] Line Length: Body text doesn't exceed 75 characters per line (optimal: 50-65)
+* [ ] Line Height: Comfortable spacing (1.5-1.7 for body text)
+* [ ] Font Size: Minimum 16px for body text (18px preferred)
+* [ ] Contrast Ratio: Text meets WCAG AA standards
+   * [ ] Dark text on light backgrounds: High contrast
+   * [ ] Light text on dark backgrounds: High contrast
+   * [ ] Text over images: Readable with overlays/shadows
+* [ ] Paragraph Spacing: Adequate white space between paragraphs
+* [ ] No Orphans/Widows: Single words on last line are minimized
+Action: Read through 3 random pages completely. If any text feels hard to read, adjust font size, line height, or contrast.
+6.2 Content Scannability
+* [ ] Clear Headings: Every section has descriptive heading
+* [ ] Logical Structure: H1 → H2 → H3 hierarchy is logical
+* [ ] Short Paragraphs: Most paragraphs are 3-5 sentences max
+* [ ] Bullet Points: Used appropriately for lists
+* [ ] Bold Key Terms: Important information is emphasized (not overdone)
+* [ ] Visual Breaks: Sections are visually distinct
+6.3 Call-to-Action Clarity
+Review every CTA on the site:
+* [ ] Action-Oriented Language: "Request a Quote", "Explore Safaris", "Book Now" (not generic "Click Here")
+* [ ] Prominent Placement: CTAs are easy to find
+* [ ] Contrast: CTAs stand out visually
+* [ ] Context: User understands what happens when clicking CTA
+* [ ] Frequency: Not too many competing CTAs on one page
+Action: List all CTAs across the site. Rate each:
+* ✅ Excellent: Clear, compelling, well-placed
+* ⚠️ Good: Works but could be improved
+* ❌ Weak: Unclear or poorly placed
+6.4 Safari Package Information Completeness
+For each safari detail page, verify user can easily find:
+* [ ] Duration: Clearly stated (e.g., "6 Days / 5 Nights")
+* [ ] Destinations: All parks/locations listed
+* [ ] Price: Visible (if available) or "Request Quote" is prominent
+* [ ] Difficulty Level: Easy/Moderate/Challenging (if applicable)
+* [ ] Group Size: Max/min participants (if applicable)
+* [ ] Inclusions: What's covered in the package
+* [ ] Exclusions: What user needs to pay separately
+* [ ] Full Itinerary: Day-by-day breakdown
+* [ ] Booking Process: Clear next steps
+Action: Imagine you're a customer. Can you easily determine if this safari fits your needs? If not, reorganize information.
+6.5 Trust Signals
+Verify trust-building elements are present:
+* [ ] Team Photos: Real people, not stock photos
+* [ ] Testimonials: Authentic reviews from real travelers
+* [ ] Contact Information: Easy to find, looks professional
+* [ ] Policies: Transparent booking and cancellation terms
+* [ ] Social Proof: TripAdvisor, Trust Pilot mentions (if applicable)
+* [ ] Professional Design: No broken elements, typos, or amateur mistakes
+* [ ] Secure Forms: Forms appear trustworthy
+6.6 Mobile User Experience
+Test complete user journey on mobile:
+Scenario: First-time visitor wants to book a Kenya safari
+* [ ] Homepage loads quickly on mobile
+* [ ] Can easily navigate to Safari Packages
+* [ ] Can filter packages on mobile
+* [ ] Can view safari details on mobile
+* [ ] Itinerary is readable on mobile
+* [ ] Can easily request a quote via modal
+* [ ] Form is easy to fill on mobile
+* [ ] Can find contact information quickly
+Action: Complete this entire journey on an actual mobile device (or thorough responsive testing). Document any friction points.
+6.7 Loading States & Feedback
+* [ ] Page Loading: Initial page load has visual feedback (if applicable)
+* [ ] Image Loading: Placeholders or smooth fade-in
+* [ ] Form Submission: Button shows loading state
+* [ ] Filter Application: Visual feedback when filtering packages
+* [ ] Map Loading: Indicator while map initializes
+* [ ] No "Dead Clicks": Every clickable element provides feedback
+6.8 Error Prevention
+* [ ] Required Field Labels: Clearly marked with asterisk or "(required)"
+* [ ] Input Types: Use appropriate HTML5 input types (email, tel, date)
+* [ ] Placeholder Text: Helpful examples in form fields
+* [ ] Format Hints: "Format: +254XXXXXXXXX" for phone numbers
+* [ ] Confirmation Dialogs: For destructive actions (if any)
+________________
+
+
+Phase 7: SEO & Metadata Verification
+Objective
+Ensure basic SEO best practices are implemented for better search visibility.
+Task Checklist
+7.1 Page Titles
+Verify every page has unique, descriptive title tag:
+* [ ] Homepage: "Cotis Safaris | Premium Kenya, Tanzania & Uganda Safari Tours"
+* [ ] About Us: "About Us | Expert Safari Guides & Personalized Service | Cotis Safaris"
+* [ ] Safari Packages: "Safari Packages | Customized Tours in Kenya, Tanzania, Uganda | Cotis Safaris"
+* [ ] Our Experiences: "Safari Experiences | Wildlife, Cultural, Adventure Tours | Cotis Safaris"
+* [ ] Contact: "Contact Us | Plan Your Dream Safari | Cotis Safaris"
+* [ ] Destinations:
+   * Kenya: "Kenya Safari Tours | Maasai Mara, Amboseli, Samburu | Cotis Safaris"
+   * Tanzania: "Tanzania Safaris | Serengeti, Kilimanjaro, Ngorongoro | Cotis Safaris"
+   * Uganda: "Uganda Safari Tours | Gorilla Trekking & Wildlife | Cotis Safaris"
+   * Zanzibar: "Zanzibar Beach Holidays | Tropical Island Getaways | Cotis Safaris"
+* [ ] Individual Safaris: "[Safari Name] | [Duration] | [Destination] | Cotis Safaris"
+Action: View page source for each page. Verify <title> tag is present and descriptive.
+7.2 Meta Descriptions
+Verify every page has compelling, 150-160 character meta description:
+* [ ] Homepage: Compelling description of company and services
+* [ ] All Major Pages: Unique descriptions that encourage clicks
+* [ ] Safari Details: Brief summary of that specific safari
+* [ ] No Duplicate Descriptions: Each page has unique description
+Action: View page source. Check for <meta name="description" content="...">. Verify it's compelling and accurate.
+7.3 Heading Structure
+Verify semantic heading structure on every page:
+* [ ] One H1 Per Page: Only one H1 (usually page title)
+* [ ] Logical Hierarchy: H1 → H2 → H3 (no skipping levels)
+* [ ] Descriptive Headings: Headings describe section content
+* [ ] Not Used for Styling: Headings aren't chosen based on visual size
+Action: Use browser extension or dev tools to visualize heading structure. Verify it's logical.
+7.4 Alt Text for Images
+* [ ] All Images Have Alt Text: No empty alt attributes
+* [ ] Descriptive Alt Text: Describes image content specifically
+   * Good: "Elephants grazing in Amboseli National Park with Mount Kilimanjaro in background"
+   * Bad: "image1.jpg" or "safari"
+* [ ] Decorative Images: Use empty alt (alt="") for purely decorative images
+* [ ] Not Keyword Stuffed: Alt text sounds natural, not spammy
+7.5 URL Structure
+* [ ] Clean URLs: /safari-packages not /page.php?id=123
+* [ ] Descriptive: URL describes page content
+* [ ] Lowercase: No uppercase in URLs
+* [ ] Hyphens: Words separated by hyphens, not underscores
+* [ ] No Unnecessary Parameters: Clean, readable URLs
+7.6 Internal Linking
+* [ ] Contextual Links: Links within body content to relevant pages
+* [ ] Descriptive Anchor Text: "Explore our Kenya safaris" not "click here"
+* [ ] No Broken Internal Links: All internal links lead somewhere
+* [ ] Footer Links: Comprehensive links to all important pages
+* [ ] Breadcrumbs: Present on deeper pages (if applicable)
+________________
+
+
+Phase 8: Accessibility Audit (WCAG AA Compliance)
+Objective
+Ensure website is usable by people with disabilities.
+Task Checklist
+8.1 Keyboard Navigation
+* [ ] All Interactive Elements: Can be reached via Tab key
+* [ ] Visible Focus Indicators: Clear outline when element is focused
+* [ ] Logical Tab Order: Tab moves through page in logical sequence
+* [ ] Dropdown Menus: Accessible via keyboard
+* [ ] Modal: Can be closed with Escape key
+* [ ] Skip Link: "Skip to main content" link for screen readers (optional but recommended)
+Action: Unplug your mouse. Navigate entire website using only keyboard. Document any unreachable elements.
+8.2 Color Contrast
+* [ ] Text Contrast: All body text meets WCAG AA (4.5:1)
+* [ ] Large Text: Headlines meet WCAG AA (3:1)
+* [ ] Interactive Elements: Buttons, links have sufficient contrast
+* [ ] Don't Rely on Color Alone: Information isn't conveyed by color only
+   * Example: Error states use icon + color, not just red text
+Action: Use WebAIM Contrast Checker or similar tool. Test:
+* Body text (#333333) on white background
+* White text on Earthy Brown (#803506) background
+* Savannah Gold (#D4A017) buttons with white text
+8.3 Screen Reader Compatibility
+* [ ] Semantic HTML: Using proper HTML5 elements (nav, main, section, article, aside, footer)
+* [ ] ARIA Labels: Present where needed (e.g., icon buttons without text)
+* [ ] Form Labels: All inputs have associated <label> tags
+* [ ] Alt Text: All images have descriptive alt text
+* [ ] Link Purpose: Links are descriptive ("View Kenya Safaris" not "Click here")
+* [ ] Heading Structure: Logical and sequential
+Action: Use screen reader (NVDA on Windows, VoiceOver on Mac) to navigate homepage and one safari detail page. Verify content is announced logically.
+8.4 Form Accessibility
+* [ ] Labels: Every input has visible label
+* [ ] Required Fields: Marked with asterisk and aria-required="true"
+* [ ] Error Messages: Announced to screen readers with aria-live or similar
+* [ ] Fieldset/Legend: Used for grouped inputs (if applicable)
+* [ ] Autocomplete: Appropriate autocomplete attributes for common fields
+________________
+
+
+Phase 9: Performance Optimization
+Objective
+Ensure fast loading times and smooth performance.
+Task Checklist
+9.1 Page Load Speed
+Use Google PageSpeed Insights or similar tool:
+* [ ] Homepage: Score 80+ on mobile, 90+ on desktop
+* [ ] Safari Packages Page: Score 75+ (may have many images)
+* [ ] Safari Detail Pages: Score 80+
+* [ ] All Other Pages: Score 85+
+If scores are low, optimize:
+* [ ] Compress images further
+* [ ] Minify CSS and JavaScript
+* [ ] Remove unused CSS/JS
+* [ ] Enable browser caching headers (if controlling server)
+* [ ] Lazy load images below fold
+9.2 Image Optimization
+* [ ] File Sizes: Hero images < 500KB, card images < 200KB, thumbnails < 100KB
+* [ ] Appropriate Dimensions: Images aren't larger than display size
+* [ ] Modern Formats: Consider WebP with fallbacks
+* [ ] Lazy Loading: loading="lazy" on all images except hero
+* [ ] No Duplicate Images: Same image isn't loaded multiple times
+9.3 Code Optimization
+* [ ] Minified CSS: Remove whitespace and comments for production
+* [ ] Minified JavaScript: Compress JS files
+* [ ] Combined Files: CSS in one file, JS in one file (or minimal files)
+* [ ] No Unused Code: Remove any unused CSS rules or JS functions
+* [ ] External Resources: Minimal external dependencies (Google Fonts, Leaflet, etc.)
+9.4 Rendering Performance
+* [ ] No Layout Shifts: Content doesn't jump as page loads (good CLS score)
+* [ ] Smooth Animations: Transitions at 60fps, no janking
+* [ ] No Excessive Repaints: Animations use transform/opacity when possible
+* [ ] Efficient JavaScript: No blocking scripts
+________________
+
+
+Phase 10: Final Cross-Page Consistency Check
+Objective
+Systematic verification that design and content standards are maintained across every single page.
+Task Checklist
+Create a spreadsheet with these pages as rows:
+Page
+	Header Present
+	Footer Present
+	Links Work
+	Images Load
+	Content Accurate
+	Design Consistent
+	Mobile Works
+	index.html
+	✅
+	✅
+	✅
+	✅
+	✅
+	✅
+	✅
+	about-us.html
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	safari-packages.html
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	our-experiences.html
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	contact.html
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	policies.html
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	safari-stories.html
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	destinations/kenya.html
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	destinations/tanzania.html
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	destinations/uganda.html
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	destinations/zanzibar.html
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	safaris/maasai-mara-3-days.html
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	safaris/tanzania-6-days.html
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	[Every other safari page]
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Go through EVERY page systematically and check off each column.
+For each page verify:
+1. Header is present and identical to other pages
+2. Footer is present and identical to other pages
+3. All navigation links work correctly
+4. All images load without errors
+5. Content is accurate and matches original site (or is improved)
+6. Design follows brand guidelines (colors, fonts, spacing)
+7. Page works perfectly on mobile
+Document any page that doesn't get all checkmarks.
+________________
+
+
+Phase 11: User Testing & Final Polish
+Objective
+Get fresh eyes on the site and catch any remaining issues.
+Task Checklist
+11.1 User Flow Testing
+Complete these realistic user journeys:
+Journey 1: Discover and Book Kenya Safari
+1. Land on homepage
+2. Click "Destinations" → "Kenya"
+3. Browse Kenya destinations
+4. Click "View Safaris" for Kenya
+5. Filter by "3-5 Days" + "Wildlife"
+6. Select "Maasai Mara 3 Days"
+7. Review itinerary and map
+8. Click "Request Quote"
+9. Fill out multi-step form
+10. Submit request
+Document: Any friction points, confusing elements, or errors
+Journey 2: Explore Experiences
+1. Land on homepage
+2. Click "Our Experiences"
+3. Browse experience cards
+4. Click "Hot Air Balloon Safaris"
+5. View related safaris
+6. Select a safari
+7. Review details
+8. Request quote
+Journey 3: Learn About Company
+1. Land on homepage
+2. Click "About Us"
+3. Read company story
+4. Scroll to "Meet the Team"
+5. Navigate to "Safari Stories"
+6. Read a blog post
+7. Navigate to "Contact"
+8. View contact information
+For each journey, verify:
+* [ ] All links work as expected
+* [ ] Content is clear and compelling
+* [ ] No confusing navigation
+* [ ] Mobile experience is smooth
+* [ ] Loading times are acceptable
+* [ ] Forms work correctly
+11.2 Content Proofreading
+* [ ] Spell-check every page
+* [ ] Check for grammatical errors
+* [ ] Verify consistent terminology (e.g., "Safari Package" vs "Safari Tour")
+* [ ] Check number formatting (phone numbers, prices)
+* [ ] Verify all proper nouns are capitalized correctly
+* [ ] Check for placeholder text that should be replaced
+11.3 Visual Polish Pass
+Go through every page and look for:
+* [ ] Inconsistent spacing
+* [ ] Misaligned elements
+* [ ] Images with different aspect ratios in same grid
+* [ ] Buttons with slightly different sizes
+* [ ] Color inconsistencies
+* [ ] Font size inconsistencies
+* [ ] Awkward line breaks in headings
+11.4 Edge Case Testing
+Test unusual scenarios:
+* [ ] Very long safari titles (do they break layout?)
+* [ ] Safari with no image (does placeholder work?)
+* [ ] Filtering with no results (does message appear?)
+* [ ] Form submission errors (do they display correctly?)
+* [ ] Slow internet connection (do pages degrade gracefully?)
+* [ ] Disabled JavaScript (does content still appear?)
+* [ ] Very wide screen (1920px+): Does content stretch awkwardly?
+* [ ] Very narrow screen (320px): Is everything accessible?
+________________
+
+
+Phase 12: Final Deliverable Checklist
+Before considering the project complete:
+Documentation
+* [ ] README file with setup instructions
+* [ ] List of all pages and their purposes
+* [ ] Guide for updating content (how to add new safaris, blog posts, etc.)
+* [ ] List of external dependencies (Google Fonts, Leaflet, etc.)
+* [ ] Browser compatibility notes
+* [ ] Known issues or limitations (if any)
+Code Quality
+* [ ] Code is commented (especially complex JavaScript)
+* [ ] Consistent code formatting throughout
+* [ ] No console.log statements left in production code
+* [ ] No commented-out code blocks
+* [ ] File structure is logical and organized
+Asset Management
+* [ ] All image sources documented
+* [ ] Broken original images replaced with contextual placeholders
+* [ ] All external resources (fonts, libraries) are from CDNs or included
+Content Completeness
+* [ ] All pages specified in original blueprint are built
+* [ ] All content from original site is preserved and organized
+* [ ] Contact information is accurate
+* [ ] Policies are complete
+* [ ] Team information is current
+Functionality
+* [ ] All interactive features work flawlessly
+* [ ] All links lead to correct destinations
+* [ ] All forms validate and provide feedback
+* [ ] Mobile experience is excellent
+* [ ] Performance is optimized
+________________
+
+
+Final Execution Instructions
+1. Work Systematically: Complete phases in order. Don't skip ahead.
+
+2. Document Everything: Create a master spreadsheet tracking:
+
+   * Every issue found
+   * Priority (Critical/High/Medium/Low)
+   * Status (Not Started/In Progress/Fixed/Verified)
+   * Page affected
+   * Fix applied
+   3. Test Thoroughly: Don't assume something works because you built it. Test every feature, every link, every page.
+
+   4. Prioritize User Experience: When in doubt, prioritize what makes the site easier and more pleasant to use.
+
+   5. Maintain Consistency: The site should feel like a cohesive whole, not a collection of random pages.
+
+   6. Be Thorough: Excellence is in the details. Check alt text. Verify spacing. Test on real devices. Polish until perfect.
+
+   7. Cross-Reference: Frequently refer back to original Cotis Safaris website to ensure no content or functionality is lost.
+
+   8. Think Like a Customer: At every step, ask: "If I were booking a $3,000+ safari, would this website inspire confidence and excitement?"
+
+________________
+
+
+Success Criteria
+The website achieves utmost excellence when:
+✅ Every single link works across all pages ✅ All content is accurate and extracted from original site ✅ All images are appropriate, high-quality, and load correctly ✅ Design is consistent across every page ✅ Footer appears identically on every page ✅ Navigation is intuitive and logical ✅ Interactive features work flawlessly on desktop and mobile ✅ Performance is fast (< 3 second load times) ✅ Mobile experience is excellent ✅ Professional standards are maintained (accessibility, SEO, security) ✅ Brand aesthetic is premium and contextually appropriate for safari company ✅ User testing reveals no friction points ✅ Zero errors in browser console ✅ Zero broken images ✅ Zero 404 errors
+________________
+
+
+Now begin the systematic audit. Work through each phase methodically. Create your tracking spreadsheet. Document every issue. Fix everything. Deliver excellence.
