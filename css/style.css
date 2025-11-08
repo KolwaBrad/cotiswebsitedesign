@@ -261,6 +261,27 @@ a:hover {
   font-size: 1.5rem;
   color: var(--earthy-brown);
   cursor: pointer;
+  z-index: 1001;
+  position: relative;
+  padding: 5px;
+  transition: var(--transition-smooth);
+}
+
+.mobile-menu-toggle.active {
+  color: var(--savannah-gold);
+  transform: rotate(90deg);
+}
+
+/* Mobile menu overlay */
+.nav.active::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: -1;
 }
 
 /* Hero Section */
@@ -399,6 +420,19 @@ a:hover {
   gap: 20px;
   flex-wrap: wrap;
   align-items: center;
+}
+
+/* Sticky filter bar for safari packages page */
+.filter-bar.sticky {
+  position: sticky;
+  top: 80px;
+  z-index: 100;
+  margin-bottom: 40px;
+}
+
+/* Ensure content has proper spacing when filter is sticky */
+.filter-bar.sticky + * {
+  margin-top: 20px;
 }
 
 .filter-select {
@@ -558,6 +592,44 @@ a:hover {
 @media (max-width: 768px) {
   .nav {
     display: none;
+    position: fixed;
+    top: 80px;
+    left: 0;
+    right: 0;
+    background: var(--pure-white);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    flex-direction: column;
+    padding: 20px;
+    gap: 15px;
+    z-index: 999;
+    max-height: calc(100vh - 80px);
+    overflow-y: auto;
+  }
+  
+  .nav.active {
+    display: flex;
+  }
+  
+  .nav-link {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--sandy-beige);
+    width: 100%;
+    text-align: left;
+  }
+  
+  .nav-link:last-child {
+    border-bottom: none;
+  }
+  
+  .dropdown-menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+    background: var(--sandy-beige);
+    margin-top: 10px;
+    border-radius: 5px;
   }
   
   .mobile-menu-toggle {
@@ -577,12 +649,22 @@ a:hover {
   }
   
   .filter-bar {
+    position: relative !important;
+    top: auto !important;
     flex-direction: column;
     align-items: stretch;
+    padding: 15px;
+  }
+  
+  .filter-bar > div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
   }
   
   .filter-select {
     min-width: auto;
+    width: 100%;
   }
   
   .modal-content {
@@ -592,6 +674,11 @@ a:hover {
   
   .grid-4 {
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+  
+  /* Ensure content doesn't hide behind fixed elements */
+  .section:first-of-type {
+    margin-top: 20px;
   }
 }
 

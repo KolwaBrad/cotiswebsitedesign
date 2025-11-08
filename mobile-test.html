@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Menu Test - Cotis Safaris</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo-link">
+                    <img src="https://cotissafaris.com/wp-content/uploads/2023/09/Logo-1-Transparent.png" alt="Cotis Safaris Logo" class="logo">
+                </a>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <div class="dropdown">
+                        <a href="#" class="nav-link">Destinations</a>
+                        <div class="dropdown-menu">
+                            <a href="destinations/kenya.html" class="dropdown-item">Kenya</a>
+                            <a href="destinations/tanzania.html" class="dropdown-item">Tanzania</a>
+                            <a href="destinations/uganda.html" class="dropdown-item">Uganda</a>
+                            <a href="destinations/zanzibar.html" class="dropdown-item">Zanzibar</a>
+                        </div>
+                    </div>
+                    <a href="safari-packages.html" class="nav-link">Safari Packages</a>
+                    <a href="our-experiences.html" class="nav-link">Our Experiences</a>
+                    <a href="about-us.html" class="nav-link">About Us</a>
+                    <a href="safari-stories.html" class="nav-link">Safari Stories</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                    <button class="btn btn-primary" data-modal="quote">Request Quote</button>
+                </nav>
+                
+                <button class="mobile-menu-toggle">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Test Content -->
+    <section class="section" style="margin-top: 100px;">
+        <div class="container">
+            <h1>Mobile Menu Test</h1>
+            <p>This page is for testing the mobile menu functionality. Resize your browser window to mobile size (768px or less) and click the hamburger menu (☰) in the top right corner.</p>
+            
+            <h2>Expected Behavior:</h2>
+            <ul>
+                <li>Hamburger menu should be visible on mobile screens</li>
+                <li>Clicking it should show the navigation menu</li>
+                <li>Menu should overlay the content with a semi-transparent background</li>
+                <li>Clicking outside the menu should close it</li>
+                <li>Clicking on menu links should close the menu</li>
+                <li>Menu should close when resizing back to desktop</li>
+            </ul>
+            
+            <h2>Filter Bar Test</h2>
+            <p>Go to <a href="safari-packages.html">Safari Packages</a> to test the filter bar. On mobile, it should not be sticky and should stack vertically.</p>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

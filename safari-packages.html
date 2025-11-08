@@ -48,6 +48,32 @@
             opacity: 0;
             transform: translateY(20px);
         }
+        
+        /* Mobile filter improvements */
+        @media (max-width: 768px) {
+            .filter-bar {
+                position: relative !important;
+                top: auto !important;
+                padding: 15px;
+            }
+            
+            .filter-bar > div:first-child {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                width: 100%;
+            }
+            
+            .filter-bar > div:first-child > div {
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+            }
+            
+            .filter-select {
+                width: 100%;
+            }
+        }
     </style>
 </head>
 <body>
